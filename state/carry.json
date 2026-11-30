@@ -1,128 +1,141 @@
 {
  "capital": 500.0,
- "cash": 500.0,
- "held": {},
- "log": [],
- "last_event": "2026-11-30T00:00:00+00:00",
- "funding_usdt": 0.0,
- "fees_usdt": 0.0,
- "started_at": "2026-11-26T14:23:37+00:00",
- "updated_at": "2026-11-30T00:08:44+00:00",
- "rates": {
-  "BTCUSDT": {
-   "avg": -0.0001039,
-   "last": -0.0001336,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "ETHUSDT": {
-   "avg": -9.4e-05,
-   "last": 3.13e-05,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "SOLUSDT": {
-   "avg": -0.0001349,
-   "last": -0.0001413,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "ZECUSDT": {
-   "avg": -0.0002186,
-   "last": -0.0002743,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "NEARUSDT": {
-   "avg": -7.62e-05,
-   "last": -0.0003475,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "XRPUSDT": {
-   "avg": -0.0001173,
-   "last": -0.0001596,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
+ "cash": 499.905,
+ "held": {
   "BNBUSDT": {
-   "avg": 0.0001,
-   "last": 0.0001,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "SUIUSDT": {
-   "avg": -0.0001207,
-   "last": -0.0001499,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "DOGEUSDT": {
-   "avg": -0.0002022,
-   "last": -0.0002867,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "UNIUSDT": {
-   "avg": -0.0001091,
-   "last": 9.77e-05,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "WLDUSDT": {
-   "avg": -0.0001672,
-   "last": -0.0001937,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "ENAUSDT": {
-   "avg": -0.0002233,
-   "last": 2.48e-05,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "HYPEUSDT": {
-   "avg": -2.83e-05,
-   "last": -0.000215,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "TRXUSDT": {
-   "avg": -0.000251,
-   "last": -9.52e-05,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "ADAUSDT": {
-   "avg": -9.16e-05,
-   "last": -0.0001731,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "AVAXUSDT": {
-   "avg": -0.0003085,
-   "last": -0.0002918,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "QNTUSDT": {
-   "avg": -6.8e-05,
-   "last": -0.0002738,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "PUMPUSDT": {
-   "avg": -0.0001488,
-   "last": 0.0001,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
-  },
-  "TAOUSDT": {
-   "avg": -0.0002344,
-   "last": -0.0002577,
-   "estimated": true,
-   "as_of": "2026-11-29 00:00:00+00:00"
+   "opened": "2026-11-30T08:00:00+00:00",
+   "avg_at_open": 0.00012498666666666667
   }
  },
- "equity": 500.0
+ "log": [
+  {
+   "t": "2026-11-30T08:00:00+00:00",
+   "sym": "BNBUSDT",
+   "kind": "open",
+   "why": "funding เฉลี่ย 3 วัน 0.0125%/รอบ (≈13.7%/ปี)",
+   "usdt": -0.095
+  }
+ ],
+ "last_event": "2026-11-30T08:00:00+00:00",
+ "funding_usdt": 0.0,
+ "fees_usdt": 0.095,
+ "started_at": "2026-11-26T14:23:37+00:00",
+ "updated_at": "2026-11-30T08:08:24+00:00",
+ "rates": {
+  "BTCUSDT": {
+   "avg": -0.0001362,
+   "last": -1.91e-05,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "ETHUSDT": {
+   "avg": -0.0001129,
+   "last": 2.83e-05,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "SOLUSDT": {
+   "avg": -0.0001597,
+   "last": 6.71e-05,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "ZECUSDT": {
+   "avg": -0.0002004,
+   "last": 0.0001,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "NEARUSDT": {
+   "avg": -7.42e-05,
+   "last": 0.0001,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "XRPUSDT": {
+   "avg": -0.0001592,
+   "last": 7.89e-05,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "BNBUSDT": {
+   "avg": 0.000125,
+   "last": 0.0002947,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "SUIUSDT": {
+   "avg": -0.0001664,
+   "last": 4.42e-05,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "DOGEUSDT": {
+   "avg": -0.0002238,
+   "last": 0.0001,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "UNIUSDT": {
+   "avg": -0.0001145,
+   "last": -2.88e-05,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "WLDUSDT": {
+   "avg": -0.0001089,
+   "last": 0.0001,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "ENAUSDT": {
+   "avg": -0.0002299,
+   "last": -0.0001581,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "HYPEUSDT": {
+   "avg": -5.17e-05,
+   "last": 0.0001,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "TRXUSDT": {
+   "avg": -0.0001283,
+   "last": 7.21e-05,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "ADAUSDT": {
+   "avg": -0.0001332,
+   "last": -0.0003978,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "AVAXUSDT": {
+   "avg": -0.0002911,
+   "last": -0.000149,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "QNTUSDT": {
+   "avg": -0.0001711,
+   "last": -0.0002692,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "PUMPUSDT": {
+   "avg": -0.0001162,
+   "last": -0.0001725,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  },
+  "TAOUSDT": {
+   "avg": -0.0003589,
+   "last": -0.0006153,
+   "estimated": true,
+   "as_of": "2026-11-30 00:00:00+00:00"
+  }
+ },
+ "equity": 499.905
 }
