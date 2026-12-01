@@ -1,6 +1,6 @@
 {
  "capital": 500.0,
- "equity": 494.3412737528601,
+ "equity": 482.04636103771315,
  "subs": {
   "L7H7N3": {
    "ZECUSDT": -0.16666666666666666,
@@ -136,28 +136,28 @@
   "WLDUSDT": -0.04444,
   "BTCUSDT": 0.01667
  },
- "last_day": "2026-11-30",
+ "last_day": "2026-12-01",
  "prices": {
-  "ADAUSDT": 0.1443,
-  "AVAXUSDT": 6.392,
-  "BNBUSDT": 555.1,
-  "BTCUSDT": 60013.02,
-  "DOGEUSDT": 0.0575,
-  "ENAUSDT": 0.0996,
-  "ETHUSDT": 1656.21,
-  "HYPEUSDT": 65.95,
-  "NEARUSDT": 2.962,
-  "PEPEUSDT": 3.47e-06,
-  "PUMPUSDT": 0.00267,
-  "QNTUSDT": 136.1,
-  "SOLUSDT": 71.39,
-  "SUIUSDT": 0.6564,
-  "TAOUSDT": 185.4,
-  "TRXUSDT": 0.2984,
-  "UNIUSDT": 4.655,
-  "WLDUSDT": 0.2416,
-  "XRPUSDT": 0.9395,
-  "ZECUSDT": 751.58
+  "AAVEUSDT": 95.72,
+  "ADAUSDT": 0.1473,
+  "AVAXUSDT": 6.586,
+  "BNBUSDT": 554.72,
+  "BTCUSDT": 59612.76,
+  "DOGEUSDT": 0.05933,
+  "ENAUSDT": 0.104,
+  "ETHUSDT": 1665.49,
+  "HYPEUSDT": 68.04,
+  "LINKUSDT": 9.211,
+  "LTCUSDT": 43.89,
+  "NEARUSDT": 3.141,
+  "PEPEUSDT": 3.59e-06,
+  "SOLUSDT": 72.57,
+  "SUIUSDT": 0.6704,
+  "TAOUSDT": 183.3,
+  "TRXUSDT": 0.293,
+  "UNIUSDT": 4.83,
+  "XRPUSDT": 0.943,
+  "ZECUSDT": 844.36
  },
  "log": [
   {
@@ -209,6 +209,17 @@
    "kind": "rebalance",
    "turnover": 0.0,
    "fee_usdt": 0.0
+  },
+  {
+   "t": "2026-12-01T00:08:33+00:00",
+   "kind": "pnl",
+   "pct": -2.487
+  },
+  {
+   "t": "2026-12-01T00:08:33+00:00",
+   "kind": "rebalance",
+   "turnover": 0.0,
+   "fee_usdt": 0.0
   }
  ],
  "curve": [
@@ -231,77 +242,81 @@
   [
    "2026-11-30T00:08:47+00:00",
    494.341
+  ],
+  [
+   "2026-12-01T00:08:33+00:00",
+   482.046
   ]
  ],
  "started_at": "2026-11-26T15:20:53+00:00",
  "fees_usdt": 0.34444,
- "updated_at": "2026-11-30T00:08:47+00:00",
+ "updated_at": "2026-12-01T00:08:33+00:00",
  "targets": [
   {
    "symbol": "TRXUSDT",
    "weight": 0.13333,
    "side": "long",
-   "mom30_pct": -8.8
+   "mom30_pct": -3.6
   },
   {
    "symbol": "XRPUSDT",
    "weight": 0.06111,
    "side": "long",
-   "mom30_pct": -25.2
+   "mom30_pct": -24.7
   },
   {
    "symbol": "QNTUSDT",
    "weight": 0.06111,
    "side": "long",
-   "mom30_pct": -29.2
+   "mom30_pct": null
   },
   {
    "symbol": "ADAUSDT",
    "weight": 0.04444,
    "side": "long",
-   "mom30_pct": -26.1
+   "mom30_pct": -23.7
   },
   {
    "symbol": "TAOUSDT",
    "weight": 0.01667,
    "side": "long",
-   "mom30_pct": -22.4
+   "mom30_pct": -22.7
   },
   {
    "symbol": "BTCUSDT",
    "weight": 0.01667,
    "side": "long",
-   "mom30_pct": -22.4
+   "mom30_pct": -23.2
   },
   {
    "symbol": "PUMPUSDT",
    "weight": 0.01111,
    "side": "long",
-   "mom30_pct": -36.0
+   "mom30_pct": null
   },
   {
    "symbol": "WLDUSDT",
    "weight": -0.04444,
    "side": "short",
-   "mom30_pct": -40.7
+   "mom30_pct": null
   },
   {
    "symbol": "UNIUSDT",
    "weight": -0.07778,
    "side": "short",
-   "mom30_pct": -35.0
+   "mom30_pct": -32.0
   },
   {
    "symbol": "ENAUSDT",
    "weight": -0.08889,
    "side": "short",
-   "mom30_pct": -47.6
+   "mom30_pct": -44.9
   },
   {
    "symbol": "ZECUSDT",
    "weight": -0.13333,
    "side": "short",
-   "mom30_pct": -40.8
+   "mom30_pct": -32.5
   }
  ]
 }
