@@ -1,24 +1,29 @@
 {
  "strategy": "keltner_bold",
- "cash": 479.69644712028196,
- "positions": {
-  "NEARUSDT": {
+ "cash": 498.5750214916209,
+ "positions": {},
+ "closed": [
+  {
    "entry": 3.502,
    "qty": 5.789018607929926,
    "cost": 20.303552879718058,
    "stop": 3.07014787284058,
    "target": null,
    "entry_time": "2026-12-03T16:07:15+00:00",
-   "checked_until": "2026-12-04T11:52:12+00:00",
-   "bars_held": 4,
+   "checked_until": "2026-12-04T12:07:12+00:00",
+   "bars_held": 5,
    "high_close": 3.502,
-   "last_price": 3.304,
+   "last_price": 3.25,
    "signal_bar": "2026-12-03 12:00:00+00:00",
-   "risk_dist": 0.43185212715941945
+   "risk_dist": 0.43185212715941945,
+   "symbol": "NEARUSDT",
+   "exit": 3.266,
+   "exit_time": "2026-12-04T12:07:13+00:00",
+   "pnl": -1.4249785083791693,
+   "reason": "signal exit"
   }
- },
- "closed": [],
- "last_bar": "2026-12-04 04:00:00+00:00",
+ ],
+ "last_bar": "2026-12-04 08:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
@@ -47,5 +52,5 @@
  },
  "day": "2026-12-04",
  "day_start_equity": 499.8943330433495,
- "loss_streak": 0
+ "loss_streak": 1
 }
