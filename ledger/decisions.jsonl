@@ -3605,3 +3605,7 @@
 {"ts": "2026-12-04T00:07:11+00:00", "strategy": "breakout_funding_filter", "role": "challenger_2", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": true}
 {"ts": "2026-12-04T00:07:12+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-03 20:00:00+00:00", "candidates": []}
 {"ts": "2026-12-04T00:07:12+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "TICK", "equity": 499.89, "cash": 479.7, "positions": ["NEARUSDT"], "new_bar": true}
+{"ts": "2026-12-04T00:09:24+00:00", "strategy": "keltner_trend", "role": "champion", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": false}
+{"ts": "2026-12-04T00:09:24+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": false}
+{"ts": "2026-12-04T00:09:24+00:00", "strategy": "breakout_funding_filter", "role": "challenger_2", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": false}
+{"ts": "2026-12-04T00:09:25+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "TICK", "equity": 499.89, "cash": 479.7, "positions": ["NEARUSDT"], "new_bar": false}
