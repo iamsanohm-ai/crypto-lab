@@ -23,7 +23,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-07 16:00:00+00:00",
+ "last_bar": "2026-12-07 20:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
@@ -50,7 +50,7 @@
    "TAOUSDT"
   ]
  },
- "day": "2026-12-07",
+ "day": "2026-12-08",
  "day_start_equity": 498.5750214916209,
  "loss_streak": 1
 }
