@@ -7074,3 +7074,12 @@
 {"ts": "2026-12-12T03:52:10+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": false}
 {"ts": "2026-12-12T03:52:10+00:00", "strategy": "breakout_funding_filter", "role": "challenger_2", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": false}
 {"ts": "2026-12-12T03:52:10+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "TICK", "equity": 498.58, "cash": 498.58, "positions": [], "new_bar": false}
+{"ts": "2026-12-12T04:07:09+00:00", "strategy": "keltner_trend", "role": "champion", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-12 00:00:00+00:00", "candidates": []}
+{"ts": "2026-12-12T04:07:09+00:00", "strategy": "keltner_trend", "role": "champion", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": true}
+{"ts": "2026-12-12T04:07:09+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-12 00:00:00+00:00", "candidates": ["PEPEUSDT"]}
+{"ts": "2026-12-12T04:07:11+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "BUY", "symbol": "PEPEUSDT", "price": 3.64e-06, "qty": 5135375.165608435, "notional": 18.69, "stop": 3.153180650024855e-06, "reason": "golden_cross_50_200 entry on bar 2026-12-12 00:00:00+00:00"}
+{"ts": "2026-12-12T04:07:11+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "TICK", "equity": 499.97, "cash": 481.28, "positions": ["PEPEUSDT"], "new_bar": true}
+{"ts": "2026-12-12T04:07:11+00:00", "strategy": "breakout_funding_filter", "role": "challenger_2", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-12 00:00:00+00:00", "candidates": []}
+{"ts": "2026-12-12T04:07:11+00:00", "strategy": "breakout_funding_filter", "role": "challenger_2", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": true}
+{"ts": "2026-12-12T04:07:11+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-12 00:00:00+00:00", "candidates": []}
+{"ts": "2026-12-12T04:07:11+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "TICK", "equity": 498.58, "cash": 498.58, "positions": [], "new_bar": true}
