@@ -51,19 +51,19 @@
   "base": {
    "return": 0.3855240603474601,
    "max_dd": -0.16607163099099997,
-   "sharpe": 0.7000933591794647,
+   "sharpe": 0.6939113901761351,
    "trades": 320
   },
   "fixed_params_full_oos": {
    "return": 0.5026999723529091,
    "max_dd": -0.15468252189334364,
-   "sharpe": 0.8447750873833655,
+   "sharpe": 0.8373110392691272,
    "trades": 322
   },
   "double_costs": {
    "return": 0.2440898392383366,
    "max_dd": -0.19501758953285464,
-   "sharpe": 0.4999631934210571,
+   "sharpe": 0.49555128291916756,
    "trades": 296
   },
   "fold_returns": {
@@ -79,49 +79,49 @@
    {
     "change": "n\u00d70.8",
     "return": 0.48861836883843734,
-    "sharpe": 0.8099975050737934,
+    "sharpe": 0.8028418491309816,
     "max_dd": -0.1575837017693671
    },
    {
     "change": "n\u00d71.2",
     "return": 0.40410299310083597,
-    "sharpe": 0.7616857803225967,
+    "sharpe": 0.7549582996629107,
     "max_dd": -0.13788290744063525
    },
    {
     "change": "fmax\u00d70.8",
     "return": 0.7567871251459732,
-    "sharpe": 1.1463303987091251,
+    "sharpe": 1.1361855072533749,
     "max_dd": -0.14081079249167894
    },
    {
     "change": "fmax\u00d71.2",
     "return": 0.49139095618942874,
-    "sharpe": 0.7859959667282768,
+    "sharpe": 0.7790530635438542,
     "max_dd": -0.16117306832111944
    },
    {
     "change": "stop\u00d70.8",
     "return": 0.5514540906670438,
-    "sharpe": 0.8053275249309131,
+    "sharpe": 0.7982132694769547,
     "max_dd": -0.1668980953100896
    },
    {
     "change": "stop\u00d71.2",
     "return": 0.35984371868571485,
-    "sharpe": 0.7393637672127634,
+    "sharpe": 0.7328340342042121,
     "max_dd": -0.1354458415210309
    },
    {
     "change": "trail\u00d70.8",
     "return": 0.36542930048863775,
-    "sharpe": 0.7022926577595991,
+    "sharpe": 0.6960912167632001,
     "max_dd": -0.15789973543026614
    },
    {
     "change": "trail\u00d71.2",
     "return": 0.5631526144584755,
-    "sharpe": 0.8532815958236545,
+    "sharpe": 0.8457420937123745,
     "max_dd": -0.18181308913350613
    }
   ],
@@ -180,19 +180,19 @@
   "base": {
    "return": 0.342915971791359,
    "max_dd": -0.14026456260466968,
-   "sharpe": 0.8135930379288566,
+   "sharpe": 0.806405505004981,
    "trades": 267
   },
   "fixed_params_full_oos": {
-   "return": 0.2365073560529487,
+   "return": 0.23662267076664656,
    "max_dd": -0.15557600104006153,
-   "sharpe": 0.5863279619225799,
-   "trades": 296
+   "sharpe": 0.5813686960779242,
+   "trades": 297
   },
   "double_costs": {
    "return": 0.27669677521936187,
    "max_dd": -0.14784334028436208,
-   "sharpe": 0.6832320229670418,
+   "sharpe": 0.6771993236525944,
    "trades": 267
   },
   "fold_returns": {
@@ -207,31 +207,155 @@
   "robustness": [
    {
     "change": "fast\u00d70.8",
-    "return": 0.1096553282214221,
-    "sharpe": 0.31419895804083015,
+    "return": 0.1074420895264454,
+    "sharpe": 0.30674685345742336,
     "max_dd": -0.18851455623583768
    },
    {
     "change": "fast\u00d71.2",
-    "return": 0.1235110334726619,
-    "sharpe": 0.3697028554000672,
+    "return": 0.12323042646763938,
+    "sharpe": 0.36578548493227786,
     "max_dd": -0.14063678561643767
    },
    {
     "change": "slow\u00d70.8",
-    "return": 0.09022466622390035,
-    "sharpe": 0.2691926357756299,
+    "return": 0.07855819963189314,
+    "sharpe": 0.24222842344373974,
     "max_dd": -0.19224955466679972
    },
    {
     "change": "slow\u00d71.2",
     "return": 0.1758330461651516,
-    "sharpe": 0.48711316840079383,
+    "sharpe": 0.48281480013201045,
     "max_dd": -0.1560236482941938
    }
   ],
   "robust_share_positive": 1.0,
-  "robust_min_return": 0.09022466622390035
+  "robust_min_return": 0.07855819963189314
+ },
+ "keltner_bold": {
+  "most_chosen_params": {
+   "k": 2.0,
+   "rs": 0.2,
+   "stop": 3.0
+  },
+  "chosen_per_fold": [
+   {
+    "test_start": "2023-11-01",
+    "params": {
+     "k": 2.0,
+     "stop": 3.0,
+     "rs": 0.2
+    }
+   },
+   {
+    "test_start": "2024-05-01",
+    "params": {
+     "k": 2.0,
+     "stop": 3.0,
+     "rs": 0.2
+    }
+   },
+   {
+    "test_start": "2024-11-01",
+    "params": {
+     "k": 2.0,
+     "stop": 3.0,
+     "rs": 0.2
+    }
+   },
+   {
+    "test_start": "2025-05-01",
+    "params": {
+     "k": 2.0,
+     "stop": 3.0,
+     "rs": 0.2
+    }
+   },
+   {
+    "test_start": "2025-11-01",
+    "params": {
+     "k": 2.0,
+     "stop": 3.0,
+     "rs": 0.2
+    }
+   },
+   {
+    "test_start": "2026-05-01",
+    "params": {
+     "k": 2.0,
+     "stop": 3.0,
+     "rs": 0.2
+    }
+   }
+  ],
+  "base": {
+   "return": 0.3589202122165056,
+   "max_dd": -0.16962505261050465,
+   "sharpe": 0.8007631054402781,
+   "trades": 621
+  },
+  "fixed_params_full_oos": {
+   "return": 0.3589202122165056,
+   "max_dd": -0.16962505261050465,
+   "sharpe": 0.8007631054402781,
+   "trades": 621
+  },
+  "double_costs": {
+   "return": 0.16255103037969998,
+   "max_dd": -0.21818148312235452,
+   "sharpe": 0.42524042564281844,
+   "trades": 620
+  },
+  "fold_returns": {
+   "2023-11-01": 0.05481721494928271,
+   "2024-05-01": 0.013224403014122421,
+   "2024-11-01": 0.17998504703482388,
+   "2025-05-01": 0.0746664534077166,
+   "2025-11-01": -0.12686894492946366,
+   "2026-05-01": 0.14836904386925265
+  },
+  "positive_folds": 5,
+  "robustness": [
+   {
+    "change": "k\u00d70.8",
+    "return": 0.18359495525463965,
+    "sharpe": 0.44399548603435585,
+    "max_dd": -0.18189297124412562
+   },
+   {
+    "change": "k\u00d71.2",
+    "return": 0.3357380262688807,
+    "sharpe": 0.7749100439197368,
+    "max_dd": -0.13247054276809156
+   },
+   {
+    "change": "stop\u00d70.8",
+    "return": 0.5111988873528168,
+    "sharpe": 0.874275939954108,
+    "max_dd": -0.18766916548432033
+   },
+   {
+    "change": "stop\u00d71.2",
+    "return": 0.29929118875676664,
+    "sharpe": 0.797894119363176,
+    "max_dd": -0.1445739134649615
+   },
+   {
+    "change": "rs\u00d70.8",
+    "return": 0.3568489363632743,
+    "sharpe": 0.7958100380849036,
+    "max_dd": -0.17461450994850392
+   },
+   {
+    "change": "rs\u00d71.2",
+    "return": 0.352850663795756,
+    "sharpe": 0.7893828829143227,
+    "max_dd": -0.16842968825085336
+   }
+  ],
+  "robust_share_positive": 1.0,
+  "robust_min_return": 0.18359495525463965
  },
  "keltner_trend": {
   "most_chosen_params": {
@@ -285,19 +409,19 @@
   "base": {
    "return": 0.38495409790654,
    "max_dd": -0.15483946837767049,
-   "sharpe": 0.8459304031875965,
+   "sharpe": 0.8384561077660636,
    "trades": 589
   },
   "fixed_params_full_oos": {
    "return": 0.37331468994455763,
    "max_dd": -0.16194235231858156,
-   "sharpe": 0.8337496418996653,
+   "sharpe": 0.826383378108356,
    "trades": 575
   },
   "double_costs": {
    "return": 0.18683789692972264,
    "max_dd": -0.20862161977165128,
-   "sharpe": 0.4788173311417946,
+   "sharpe": 0.474592258369832,
    "trades": 575
   },
   "fold_returns": {
@@ -313,30 +437,240 @@
    {
     "change": "k\u00d70.8",
     "return": 0.2677938920209415,
-    "sharpe": 0.6058014837462817,
+    "sharpe": 0.6004539130670226,
     "max_dd": -0.16387388024685168
    },
    {
     "change": "k\u00d71.2",
     "return": 0.39129410227502026,
-    "sharpe": 0.8840073253058028,
+    "sharpe": 0.8761952070641909,
     "max_dd": -0.12594341687292232
    },
    {
     "change": "stop\u00d70.8",
     "return": 0.5410848599008105,
-    "sharpe": 0.9203636011865444,
+    "sharpe": 0.912228754615421,
     "max_dd": -0.1848828922094946
    },
    {
     "change": "stop\u00d71.2",
     "return": 0.3104483840670287,
-    "sharpe": 0.8297528942137632,
+    "sharpe": 0.8224220738531459,
     "max_dd": -0.13782539482850975
    }
   ],
   "robust_share_positive": 1.0,
   "robust_min_return": 0.2677938920209415
+ },
+ "ts_momentum": {
+  "most_chosen_params": {
+   "look": 84,
+   "stop": 4.0
+  },
+  "chosen_per_fold": [
+   {
+    "test_start": "2023-11-01",
+    "params": {
+     "look": 84,
+     "stop": 4.0
+    }
+   },
+   {
+    "test_start": "2024-05-01",
+    "params": {
+     "look": 84,
+     "stop": 4.0
+    }
+   },
+   {
+    "test_start": "2024-11-01",
+    "params": {
+     "look": 84,
+     "stop": 4.0
+    }
+   },
+   {
+    "test_start": "2025-05-01",
+    "params": {
+     "look": 84,
+     "stop": 3.0
+    }
+   },
+   {
+    "test_start": "2025-11-01",
+    "params": {
+     "look": 84,
+     "stop": 3.0
+    }
+   },
+   {
+    "test_start": "2026-05-01",
+    "params": {
+     "look": 84,
+     "stop": 4.0
+    }
+   }
+  ],
+  "base": {
+   "return": 0.18731963600900636,
+   "max_dd": -0.2679274441192735,
+   "sharpe": 0.4428015524718687,
+   "trades": 979
+  },
+  "fixed_params_full_oos": {
+   "return": 0.2823711702655016,
+   "max_dd": -0.21060858339497313,
+   "sharpe": 0.6355286789598907,
+   "trades": 944
+  },
+  "double_costs": {
+   "return": -0.25761320133776144,
+   "max_dd": -0.3640893050790094,
+   "sharpe": -0.6563320853889637,
+   "trades": 962
+  },
+  "fold_returns": {
+   "2023-11-01": -0.04834044829105899,
+   "2024-05-01": -0.03302975026406951,
+   "2024-11-01": 0.34781244346834894,
+   "2025-05-01": -0.05155691668355078,
+   "2025-11-01": -0.07215365437764909,
+   "2026-05-01": 0.08781772217720074
+  },
+  "positive_folds": 2,
+  "robustness": [
+   {
+    "change": "look\u00d70.8",
+    "return": 0.03697303707912014,
+    "sharpe": 0.15489535562918977,
+    "max_dd": -0.2720225947769248
+   },
+   {
+    "change": "look\u00d71.2",
+    "return": 0.026923254310227795,
+    "sharpe": 0.13187563796760648,
+    "max_dd": -0.15690886412925453
+   },
+   {
+    "change": "stop\u00d70.8",
+    "return": 0.342046303555698,
+    "sharpe": 0.6564695635775432,
+    "max_dd": -0.25428741315923775
+   },
+   {
+    "change": "stop\u00d71.2",
+    "return": 0.2024176304202916,
+    "sharpe": 0.5421855452392044,
+    "max_dd": -0.18269780834276783
+   }
+  ],
+  "robust_share_positive": 1.0,
+  "robust_min_return": 0.026923254310227795
+ },
+ "volume_spike_momentum": {
+  "most_chosen_params": {
+   "mult": 5,
+   "stop": 1.5
+  },
+  "chosen_per_fold": [
+   {
+    "test_start": "2023-11-01",
+    "params": {
+     "mult": 3,
+     "stop": 1.5
+    }
+   },
+   {
+    "test_start": "2024-05-01",
+    "params": {
+     "mult": 3,
+     "stop": 2.5
+    }
+   },
+   {
+    "test_start": "2024-11-01",
+    "params": {
+     "mult": 5,
+     "stop": 2.5
+    }
+   },
+   {
+    "test_start": "2025-05-01",
+    "params": {
+     "mult": 5,
+     "stop": 1.5
+    }
+   },
+   {
+    "test_start": "2025-11-01",
+    "params": {
+     "mult": 5,
+     "stop": 1.5
+    }
+   },
+   {
+    "test_start": "2026-05-01",
+    "params": {
+     "mult": 5,
+     "stop": 1.5
+    }
+   }
+  ],
+  "base": {
+   "return": 0.20870029307941396,
+   "max_dd": -0.16766951679657516,
+   "sharpe": 0.5070578571290064,
+   "trades": 244
+  },
+  "fixed_params_full_oos": {
+   "return": 0.39876698776529196,
+   "max_dd": -0.133069704426652,
+   "sharpe": 0.9628164538039021,
+   "trades": 120
+  },
+  "double_costs": {
+   "return": 0.2373331674356327,
+   "max_dd": -0.1479302613001373,
+   "sharpe": 0.6134693485340807,
+   "trades": 232
+  },
+  "fold_returns": {
+   "2023-11-01": -0.04632010577057932,
+   "2024-05-01": -0.02650101674029992,
+   "2024-11-01": 0.11060929295433364,
+   "2025-05-01": 0.022754367720780877,
+   "2025-11-01": -0.02737097472539385,
+   "2026-05-01": 0.17842141651115417
+  },
+  "positive_folds": 3,
+  "robustness": [
+   {
+    "change": "mult\u00d70.8",
+    "return": 0.7186931583216465,
+    "sharpe": 1.206207366173754,
+    "max_dd": -0.1485650053515588
+   },
+   {
+    "change": "mult\u00d71.2",
+    "return": 0.3020781639597183,
+    "sharpe": 0.928724617287371,
+    "max_dd": -0.0921530955658042
+   },
+   {
+    "change": "stop\u00d70.8",
+    "return": 0.4591533308658817,
+    "sharpe": 1.0030890367224976,
+    "max_dd": -0.13843197942413754
+   },
+   {
+    "change": "stop\u00d71.2",
+    "return": 0.3664873149311636,
+    "sharpe": 0.961173030763597,
+    "max_dd": -0.11953396778635361
+   }
+  ],
+  "robust_share_positive": 1.0,
+  "robust_min_return": 0.3020781639597183
  },
  "weekly_open_trend": {
   "most_chosen_params": {
@@ -383,19 +717,19 @@
   "base": {
    "return": 0.3656809084819317,
    "max_dd": -0.19085638882434508,
-   "sharpe": 0.6275692283125349,
+   "sharpe": 0.6220291055624749,
    "trades": 717
   },
   "fixed_params_full_oos": {
    "return": 0.22546779420211993,
    "max_dd": -0.1418279316053498,
-   "sharpe": 0.507921128169343,
+   "sharpe": 0.503438895807742,
    "trades": 700
   },
   "double_costs": {
    "return": 0.13878166719998686,
    "max_dd": -0.21118777459660243,
-   "sharpe": 0.3133896709101144,
+   "sharpe": 0.31062530880666717,
    "trades": 714
   },
   "fold_returns": {
@@ -411,13 +745,13 @@
    {
     "change": "stop\u00d70.8",
     "return": 0.3536700304634759,
-    "sharpe": 0.6110838681513445,
+    "sharpe": 0.6056895746455245,
     "max_dd": -0.16965786067809518
    },
    {
     "change": "stop\u00d71.2",
     "return": 0.20944309758516066,
-    "sharpe": 0.5479242790214602,
+    "sharpe": 0.5430884796381654,
     "max_dd": -0.11838138158320455
    }
   ],
@@ -428,25 +762,64 @@
   "breakout_funding_filter": {
    "breakout_funding_filter": 1.0,
    "golden_cross_50_200": 0.68,
+   "keltner_bold": 0.73,
    "keltner_trend": 0.74,
+   "ts_momentum": 0.58,
+   "volume_spike_momentum": 0.54,
    "weekly_open_trend": 0.7
   },
   "golden_cross_50_200": {
    "breakout_funding_filter": 0.68,
    "golden_cross_50_200": 1.0,
+   "keltner_bold": 0.66,
    "keltner_trend": 0.67,
+   "ts_momentum": 0.73,
+   "volume_spike_momentum": 0.48,
    "weekly_open_trend": 0.7
+  },
+  "keltner_bold": {
+   "breakout_funding_filter": 0.73,
+   "golden_cross_50_200": 0.66,
+   "keltner_bold": 1.0,
+   "keltner_trend": 0.98,
+   "ts_momentum": 0.65,
+   "volume_spike_momentum": 0.63,
+   "weekly_open_trend": 0.77
   },
   "keltner_trend": {
    "breakout_funding_filter": 0.74,
    "golden_cross_50_200": 0.67,
+   "keltner_bold": 0.98,
    "keltner_trend": 1.0,
+   "ts_momentum": 0.66,
+   "volume_spike_momentum": 0.63,
    "weekly_open_trend": 0.78
+  },
+  "ts_momentum": {
+   "breakout_funding_filter": 0.58,
+   "golden_cross_50_200": 0.73,
+   "keltner_bold": 0.65,
+   "keltner_trend": 0.66,
+   "ts_momentum": 1.0,
+   "volume_spike_momentum": 0.47,
+   "weekly_open_trend": 0.67
+  },
+  "volume_spike_momentum": {
+   "breakout_funding_filter": 0.54,
+   "golden_cross_50_200": 0.48,
+   "keltner_bold": 0.63,
+   "keltner_trend": 0.63,
+   "ts_momentum": 0.47,
+   "volume_spike_momentum": 1.0,
+   "weekly_open_trend": 0.58
   },
   "weekly_open_trend": {
    "breakout_funding_filter": 0.7,
    "golden_cross_50_200": 0.7,
+   "keltner_bold": 0.77,
    "keltner_trend": 0.78,
+   "ts_momentum": 0.67,
+   "volume_spike_momentum": 0.58,
    "weekly_open_trend": 1.0
   }
  }

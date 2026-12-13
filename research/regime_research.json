@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-11-25T15:28:59+00:00",
+ "generated_at": "2026-12-13T23:47:49+00:00",
  "period": [
   "2023-11-01 00:00:00+00:00",
-  "2026-11-24 08:00:00+00:00"
+  "2026-12-13 16:00:00+00:00"
  ],
  "filters": [
   {
    "filter": "none",
    "label": "ไม่มีตัวกรอง (ซื้อทุกสัญญาณ)",
-   "return_pct": 24.37,
-   "sharpe": 0.58,
+   "return_pct": 23.57,
+   "sharpe": 0.56,
    "max_dd_pct": -20.12,
-   "trades": 682,
-   "win_pct": 33.0,
-   "expectancy_r": 0.07
+   "trades": 684,
+   "win_pct": 32.9,
+   "expectancy_r": 0.068
   },
   {
    "filter": "ema50",
    "label": "BTC เหนือ EMA50 (เร็ว)",
-   "return_pct": 34.88,
-   "sharpe": 0.79,
+   "return_pct": 34.48,
+   "sharpe": 0.78,
    "max_dd_pct": -14.65,
-   "trades": 591,
+   "trades": 592,
    "win_pct": 33.8,
-   "expectancy_r": 0.107
+   "expectancy_r": 0.106
   },
   {
    "filter": "ema100",
    "label": "BTC เหนือ EMA100",
    "return_pct": 37.97,
-   "sharpe": 0.85,
+   "sharpe": 0.84,
    "max_dd_pct": -14.97,
    "trades": 586,
    "win_pct": 34.6,
@@ -39,7 +39,7 @@
    "filter": "ema200",
    "label": "BTC เหนือ EMA200 (ปัจจุบัน)",
    "return_pct": 37.61,
-   "sharpe": 0.84,
+   "sharpe": 0.83,
    "max_dd_pct": -16.02,
    "trades": 574,
    "win_pct": 35.0,
@@ -49,7 +49,7 @@
    "filter": "ema200_or_slope",
    "label": "BTC เหนือ EMA200 หรือ EMA50 ชันขึ้นและราคาเหนือ EMA50",
    "return_pct": 35.33,
-   "sharpe": 0.8,
+   "sharpe": 0.79,
    "max_dd_pct": -17.03,
    "trades": 606,
    "win_pct": 34.2,
@@ -66,10 +66,10 @@
    "expectancy_r": 0.108
   }
  ],
- "btc_now": 60424,
- "ema200_now": 70603,
- "gap_pct": 16.8,
- "ema200_change_7d_pct": -6.39,
+ "btc_now": 47975,
+ "ema200_now": 57506,
+ "gap_pct": 19.9,
+ "ema200_change_7d_pct": -8.15,
  "crosses": [
   {
    "time": "2022-11-03 04:00:00+00:00",
@@ -1291,7 +1291,7 @@
    "price": 81776,
    "from_low_pct": 30.1,
    "next_30d_pct": -7.3,
-   "next_90d_pct": -26.1,
+   "next_90d_pct": -41.3,
    "stayed_above_days": 4.2,
    "complete": false
   },
@@ -1300,7 +1300,7 @@
    "price": 83331,
    "from_low_pct": 32.5,
    "next_30d_pct": -11.4,
-   "next_90d_pct": -27.5,
+   "next_90d_pct": -42.4,
    "stayed_above_days": 1.5,
    "complete": false
   },
@@ -1309,7 +1309,7 @@
    "price": 82418,
    "from_low_pct": 31.0,
    "next_30d_pct": -20.2,
-   "next_90d_pct": -26.7,
+   "next_90d_pct": -41.8,
    "stayed_above_days": 1.0,
    "complete": false
   },
@@ -1318,7 +1318,7 @@
    "price": 82070,
    "from_low_pct": 27.2,
    "next_30d_pct": -20.8,
-   "next_90d_pct": -26.4,
+   "next_90d_pct": -41.5,
    "stayed_above_days": 0.2,
    "complete": false
   },
@@ -1327,7 +1327,7 @@
    "price": 82116,
    "from_low_pct": 18.7,
    "next_30d_pct": -20.9,
-   "next_90d_pct": -26.4,
+   "next_90d_pct": -41.6,
    "stayed_above_days": 0.7,
    "complete": false
   },
@@ -1336,7 +1336,7 @@
    "price": 82138,
    "from_low_pct": 10.2,
    "next_30d_pct": -23.0,
-   "next_90d_pct": -26.4,
+   "next_90d_pct": -41.6,
    "stayed_above_days": 0.2,
    "complete": false
   },
@@ -1345,7 +1345,7 @@
    "price": 82618,
    "from_low_pct": 9.2,
    "next_30d_pct": -23.6,
-   "next_90d_pct": -26.9,
+   "next_90d_pct": -41.9,
    "stayed_above_days": 1.8,
    "complete": false
   },
@@ -1353,8 +1353,8 @@
    "time": "2026-10-29 12:00:00+00:00",
    "price": 81778,
    "from_low_pct": 8.1,
-   "next_30d_pct": -26.1,
-   "next_90d_pct": -26.1,
+   "next_30d_pct": -27.2,
+   "next_90d_pct": -41.3,
    "stayed_above_days": 0.2,
    "complete": false
   },
@@ -1362,8 +1362,8 @@
    "time": "2026-11-04 20:00:00+00:00",
    "price": 80504,
    "from_low_pct": 6.4,
-   "next_30d_pct": -24.9,
-   "next_90d_pct": -24.9,
+   "next_30d_pct": -43.5,
+   "next_90d_pct": -40.4,
    "stayed_above_days": 0.3,
    "complete": false
   }
