@@ -104,6 +104,12 @@ def main():
     j = json.loads((ROOT / "research" / "judge_results.json").read_text())
     fc = json.loads((ROOT / "research" / "final_check.json").read_text())
     bh = j["benchmarks"]
+    write_cards(cfg, j, fc, bh)
+    _rest(cfg, j, fc, bh)
+
+
+def write_cards(cfg, j, fc, bh):
+    """การ์ดของทุกกลยุทธ์ใน config (ไม่ต้องใช้ข้อมูลราคา — ทดสอบได้ใน CI)."""
     for s in cfg["strategies"]:
         path = ROOT / "research" / "cards" / f"{s['role']}_{s['name']}.md"
         if s["name"] not in j.get("results", {}) or s["name"] not in fc:   # กลยุทธ์ใหม่: ยังไม่มีผล Judge/final check → การ์ดย่อ (ไม่ให้งานกลางคืนพัง)
@@ -112,6 +118,9 @@ def main():
                             f"- เข้า: {r['entry']}\n- ออก: {r['exit']}\n- stop: {r['stop']}\n- สัญญาณเตือน: {r['warning']}\n")
             continue
         path.write_text(card(s["role"], s, j, fc, bh))
+
+
+def _rest(cfg, j, fc, bh):
     rows = sorted(j["results"].items(), key=lambda kv: -kv[1]["metrics"]["sharpe"])
     chosen = {s["name"]: s["role"] for s in cfg["strategies"]}
     lines = ["# ผล Judge — ทุกไอเดีย (walk-forward OOS, หลังต้นทุน)\n",

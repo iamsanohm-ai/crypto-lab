@@ -79,6 +79,8 @@ def test_cards_for_every_configured_strategy(tmp_path, monkeypatch):
     for f in ("judge_results.json", "final_check.json"):
         (tmp_path / "research" / f).write_text((real_root / "research" / f).read_text())
     monkeypatch.setattr(cards, "ROOT", tmp_path)
-    cards.main()
+    import json as _j
+    j = _j.loads((tmp_path / "research" / "judge_results.json").read_text()); fc = _j.loads((tmp_path / "research" / "final_check.json").read_text())
+    cards.write_cards(cfg, j, fc, j["benchmarks"])
     for s in cfg["strategies"]:
         assert (tmp_path / "research" / "cards" / f"{s['role']}_{s['name']}.md").exists()
