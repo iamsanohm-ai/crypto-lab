@@ -24,7 +24,20 @@ RULES = {
         "exit": "trailing stop = ราคาปิดสูงสุด − 3×ATR(14) (ไม่มี exit ตามสัญญาณ)",
         "stop": "เริ่มต้น 2×ATR(14)",
         "warning": "กำไรทั้งหมดมาจาก ≤2 เทรดในรอบ 3 เดือน หรือ funding estimate ห่างจากค่าจริงรายเดือนมาก"},
+    "keltner_bold": {
+        "entry": "เหมือน keltner_trend แต่ซื้อได้แม้ BTC อยู่ใต้ EMA200 ถ้าเหรียญแข็งกว่า BTC เกิน 20% ใน 30 วัน",
+        "exit": "ปิดต่ำกว่า EMA20 (ถ้า BTC ขาลง: ปิดต่ำกว่า EMA10 = ออกเร็วขึ้น); trailing stop = ราคาปิดสูงสุด − 3×ATR; กำไร 1R → stop มาที่ทุน",
+        "stop": "เริ่มต้น 3.0×ATR(20) ใต้ราคาเข้า",
+        "warning": "เทรดที่เข้าตอน BTC ขาลงขาดทุนเฉลี่ยในอดีต (−0.2R) — ถ้าผลจริงแย่กว่า champion ต่อเนื่อง ให้หยุด"},
 }
+
+
+def rules_for(name: str) -> dict:
+    """กฎของกลยุทธ์สำหรับการ์ด — กลยุทธ์ใหม่ที่ยังไม่มีคำอธิบายเฉพาะใช้เหตุผลจาก IDEAS แทน (ไม่ให้งานกลางคืนพัง)."""
+    if name in RULES:
+        return RULES[name]
+    why = IDEAS.get(name, {}).get("reason", "—")
+    return {"entry": why, "exit": "ตามโค้ดใน lab/strategies.py", "stop": "ตามโค้ดใน lab/strategies.py", "warning": "ยังไม่มีคำอธิบายเฉพาะ — ดูผลจริงเทียบ backtest"}
 
 
 def pct(x): return f"{x:+.1%}"
@@ -34,7 +47,7 @@ def card(role, s, j, fc, bh):
     r = j["results"][s["name"]]
     mt, reg, sc = r["metrics"], r["regimes"], r["score"]
     f = fc[s["name"]]
-    rules = RULES[s["name"]]
+    rules = rules_for(s["name"])
     folds = " · ".join(f"{k[:7]} {pct(v)}" for k, v in f["fold_returns"].items())
     rob = ", ".join(f"{x['change']} {pct(x['return'])}" for x in f["robustness"])
     return f"""# {role.upper()}: `{s['name']}`  ·  params {s['params']}
@@ -92,7 +105,13 @@ def main():
     fc = json.loads((ROOT / "research" / "final_check.json").read_text())
     bh = j["benchmarks"]
     for s in cfg["strategies"]:
-        (ROOT / "research" / "cards" / f"{s['role']}_{s['name']}.md").write_text(card(s["role"], s, j, fc, bh))
+        path = ROOT / "research" / "cards" / f"{s['role']}_{s['name']}.md"
+        if s["name"] not in j.get("results", {}) or s["name"] not in fc:   # กลยุทธ์ใหม่: ยังไม่มีผล Judge/final check → การ์ดย่อ (ไม่ให้งานกลางคืนพัง)
+            r = rules_for(s["name"])
+            path.write_text(f"# {s['role'].upper()}: `{s['name']}`  ·  params {s['params']}\n\n**ยังไม่มีผล Judge/final check** — จะเติมในรอบกลางคืนถัดไป\n\n"
+                            f"- เข้า: {r['entry']}\n- ออก: {r['exit']}\n- stop: {r['stop']}\n- สัญญาณเตือน: {r['warning']}\n")
+            continue
+        path.write_text(card(s["role"], s, j, fc, bh))
     rows = sorted(j["results"].items(), key=lambda kv: -kv[1]["metrics"]["sharpe"])
     chosen = {s["name"]: s["role"] for s in cfg["strategies"]}
     lines = ["# ผล Judge — ทุกไอเดีย (walk-forward OOS, หลังต้นทุน)\n",

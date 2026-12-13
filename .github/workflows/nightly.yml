@@ -57,5 +57,5 @@ jobs:
           git add research docs/library.json docs/scalp_research.json docs/short_research.json docs/xs_research.json   # state/ledger/data.json เขียนโดย bot-loop เท่านั้น (กันชนกัน)
           git diff --cached --quiet && exit 0
           git commit -m "${{ steps.pick.outputs.job }} $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done
           exit 1

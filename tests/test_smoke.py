@@ -66,3 +66,19 @@ def test_probability_engine_and_learning(tmp_path, monkeypatch):
     (tmp_path / "pred.jsonl").write_text("\n".join(json.dumps({"t": "2026-01-01T00:00:00+00:00", "sym": "X", "p": 0.8, "price": 1, "outcome": int(i < 30)}) for i in range(100)))
     cal = pb.calibration()
     assert cal["n"] == 100 and pb.calibrate(0.8, cal) < 0.6
+
+
+def test_cards_for_every_configured_strategy(tmp_path, monkeypatch):
+    """งานกลางคืนพัง 12 วัน (KeyError: keltner_bold ใน cards.RULES) — การ์ดต้องสร้างได้ทุกกลยุทธ์ แม้ยังไม่มีผล Judge."""
+    import lab.cards as cards
+    cfg = cfg_with_unjudged()
+    monkeypatch.setattr(cards.yaml, "safe_load", lambda _t: cfg)
+    real_root = cards.ROOT
+    (tmp_path / "research" / "cards").mkdir(parents=True)
+    (tmp_path / "config").mkdir(); (tmp_path / "config" / "strategy.yaml").write_text((real_root / "config" / "strategy.yaml").read_text())
+    for f in ("judge_results.json", "final_check.json"):
+        (tmp_path / "research" / f).write_text((real_root / "research" / f).read_text())
+    monkeypatch.setattr(cards, "ROOT", tmp_path)
+    cards.main()
+    for s in cfg["strategies"]:
+        assert (tmp_path / "research" / "cards" / f"{s['role']}_{s['name']}.md").exists()
