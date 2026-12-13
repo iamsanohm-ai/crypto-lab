@@ -41,6 +41,7 @@ jobs:
             python -m lab.scanner || echo "scanner failed"
             python -m lab.carry || echo "carry failed"
             python -m lab.xs_paper || echo "xs failed"
+            [ "$(date +%M)" -lt 15 ] && GITHUB_TOKEN="${{ github.token }}" python -m lab.watchdog || true   # ยามเฝ้าระบบทุกชั่วโมง (cron ของ GitHub เลื่อนบ่อย)
             if ! python -m lab.dashboard; then
               echo "dashboard failed"; NOWA=$(date +%s)
               if [ $(( NOWA - ${LAST_ALERT:-0} )) -gt 3600 ]; then python -m lab.watchdog alert "สร้างหน้าเว็บไม่สำเร็จในรอบบอท — หน้าเว็บจะแสดงข้อมูลเก่า"; LAST_ALERT=$NOWA; fi

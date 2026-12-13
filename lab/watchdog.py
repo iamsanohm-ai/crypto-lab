@@ -28,13 +28,17 @@ def send(text: str):
 
 
 def failed_runs(window_min: int = 70) -> list[str]:
+    """งานที่ "ยังล้มเหลวอยู่" = รอบล่าสุดของ workflow นั้นล้มเหลว (ไม่จำกัดเวลา — เตือนซ้ำจนกว่าจะแก้)."""
     repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
     if not repo or not tok:
         return []
-    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/runs?per_page=30", headers={"Authorization": f"Bearer {tok}"})
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/actions/runs?per_page=60&status=completed", headers={"Authorization": f"Bearer {tok}"})
     runs = json.loads(urllib.request.urlopen(req, timeout=20).read())["workflow_runs"]
-    return [f"{r['name']} ล้มเหลว ({r['html_url']})" for r in runs
-            if r["conclusion"] == "failure" and (age_min(r["updated_at"]) or 1e9) < window_min]
+    latest = {}
+    for r in runs:                                   # เรียงจากใหม่ไปเก่า
+        if r["name"] != "pages build and deployment" and r["conclusion"] != "cancelled":
+            latest.setdefault(r["name"], r)
+    return [f"{r['name']} ล้มเหลวและยังไม่ถูกแก้ (ล่าสุด {r['updated_at'][:16]} UTC) {r['html_url']}" for r in latest.values() if r["conclusion"] == "failure"]
 
 
 def check() -> list[str]:
