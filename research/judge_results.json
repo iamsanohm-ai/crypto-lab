@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T23:47:00+00:00",
+ "generated_at": "2026-12-14T06:08:21+00:00",
  "oos_period": [
   "2023-11-01 00:00:00+00:00",
-  "2026-12-13 16:00:00+00:00"
+  "2026-12-14 00:00:00+00:00"
  ],
  "costs": {
   "fee_per_side": 0.001,
@@ -17,10 +17,10 @@
  },
  "benchmarks": {
   "btc_buy_hold": {
-   "return": 0.39386897705878243,
+   "return": 0.3761249796620414,
    "max_dd": -0.6629792120790863,
-   "sharpe": 0.4425712490492555,
-   "calmar": 0.5940894825700781,
+   "sharpe": 0.433826365962012,
+   "calmar": 0.5673254497415128,
    "avg_r": 0.0,
    "profit_factor": NaN,
    "worst_month": -0.23161629460021782,
@@ -29,10 +29,10 @@
    "exposure": 0.0
   },
   "top20_equal_weight": {
-   "return": -0.7259523357575166,
+   "return": -0.7265959214830662,
    "max_dd": -0.9022125558217148,
-   "sharpe": -0.20410922502537282,
-   "calmar": -0.8046355939885315,
+   "sharpe": -0.20508470190217729,
+   "calmar": -0.8053489355635259,
    "avg_r": 0.0,
    "profit_factor": NaN,
    "worst_month": -0.30506113901171117,
@@ -41,10 +41,10 @@
    "exposure": 0.0
   },
   "btc_dca_weekly": {
-   "return": -0.32954479543908133,
+   "return": -0.3380797119916137,
    "max_dd": -0.6069044099157432,
-   "sharpe": -0.29870181904365894,
-   "calmar": -0.5429929162729797,
+   "sharpe": -0.3128393191188311,
+   "calmar": -0.557055948956689,
    "avg_r": 0.0,
    "profit_factor": NaN,
    "worst_month": -0.22648108988231264,
@@ -61,7 +61,7 @@
    "metrics": {
     "return": 0.17889368136162553,
     "max_dd": -0.17089665320237524,
-    "sharpe": 0.38230055096554644,
+    "sharpe": 0.3821327715277182,
     "calmar": 1.0467945276247175,
     "trades": 488,
     "win_rate": 0.3176229508196721,
@@ -70,7 +70,7 @@
     "worst_month": -0.06815735839412318,
     "worst_month_label": "2024-10",
     "longest_losing_streak": 24,
-    "exposure": 1.4828040392214255
+    "exposure": 1.482370153621068
    },
    "regimes": {
     "bear": {
@@ -146,7 +146,7 @@
    "metrics": {
     "return": 0.0667445283778223,
     "max_dd": -0.19040997421211803,
-    "sharpe": 0.2257315141269049,
+    "sharpe": 0.22563247366906067,
     "calmar": 0.35053063083485547,
     "trades": 391,
     "win_rate": 0.3145780051150895,
@@ -155,7 +155,7 @@
     "worst_month": -0.06392569580315488,
     "worst_month_label": "2024-10",
     "longest_losing_streak": 14,
-    "exposure": 0.8153080638079906
+    "exposure": 0.8150694952450622
    },
    "regimes": {
     "bear": {
@@ -231,7 +231,7 @@
    "metrics": {
     "return": -0.20178219878334358,
     "max_dd": -0.222994225534762,
-    "sharpe": -1.0292456851831495,
+    "sharpe": -1.028792851393576,
     "calmar": -0.9048763406292253,
     "trades": 514,
     "win_rate": 0.20622568093385213,
@@ -240,7 +240,7 @@
     "worst_month": -0.0544193490578746,
     "worst_month_label": "2026-10",
     "longest_losing_streak": 31,
-    "exposure": 0.5057807697936485
+    "exposure": 0.5056327724945135
    },
    "regimes": {
     "bear": {
@@ -316,7 +316,7 @@
    "metrics": {
     "return": -0.019759553453720047,
     "max_dd": -0.13961135619988652,
-    "sharpe": -0.0995961688857756,
+    "sharpe": -0.09955247565061678,
     "calmar": -0.14153256577086462,
     "trades": 138,
     "win_rate": 0.5434782608695652,
@@ -325,7 +325,7 @@
     "worst_month": -0.02973804667944191,
     "worst_month_label": "2024-10",
     "longest_losing_streak": 11,
-    "exposure": 0.19449729255085613
+    "exposure": 0.1944403803950256
    },
    "regimes": {
     "bear": {
@@ -401,7 +401,7 @@
    "metrics": {
     "return": 0.05542521474480422,
     "max_dd": -0.08321804651961773,
-    "sharpe": 0.33555315575031774,
+    "sharpe": 0.33540590579214324,
     "calmar": 0.6660239823310241,
     "trades": 116,
     "win_rate": 0.5172413793103449,
@@ -410,7 +410,7 @@
     "worst_month": -0.02569424637079032,
     "worst_month_label": "2024-04",
     "longest_losing_streak": 8,
-    "exposure": 0.15161715205619786
+    "exposure": 0.15157278712509145
    },
    "regimes": {
     "bear": {
@@ -486,7 +486,7 @@
    "metrics": {
     "return": -0.17999228698539882,
     "max_dd": -0.2331058231476727,
-    "sharpe": -1.0693108994476168,
+    "sharpe": -1.0688403301223843,
     "calmar": -0.7721483940423641,
     "trades": 1106,
     "win_rate": 0.6003616636528029,
@@ -495,7 +495,7 @@
     "worst_month": -0.039785970179902375,
     "worst_month_label": "2025-09",
     "longest_losing_streak": 15,
-    "exposure": 0.6123225523196254
+    "exposure": 0.6121433796634967
    },
    "regimes": {
     "bear": {
@@ -569,22 +569,22 @@
    "reason": "funding \u0e15\u0e34\u0e14\u0e25\u0e1a\u0e2b\u0e19\u0e31\u0e01\u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32\u0e04\u0e19 short \u0e41\u0e2d\u0e2d\u0e31\u0e14\u0e41\u0e25\u0e30\u0e15\u0e49\u0e2d\u0e07\u0e08\u0e48\u0e32\u0e22\u0e04\u0e48\u0e32\u0e16\u0e37\u0e2d \u0e40\u0e21\u0e37\u0e48\u0e2d\u0e23\u0e32\u0e04\u0e32\u0e44\u0e21\u0e48\u0e25\u0e07\u0e15\u0e48\u0e2d\u0e08\u0e30\u0e40\u0e01\u0e34\u0e14 short squeeze",
    "kills": "\u0e02\u0e48\u0e32\u0e27\u0e23\u0e49\u0e32\u0e22\u0e08\u0e23\u0e34\u0e07\u0e08\u0e31\u0e07\u0e17\u0e35\u0e48\u0e17\u0e33\u0e43\u0e2b\u0e49 short \u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07 (\u0e40\u0e0a\u0e48\u0e19 hack, delist)",
    "metrics": {
-    "return": -0.331272804102951,
+    "return": -0.33084437462900207,
     "max_dd": -0.37288349438461155,
-    "sharpe": -1.4845408858918636,
-    "calmar": -0.8884083342162067,
+    "sharpe": -1.4813818629213642,
+    "calmar": -0.8872593708525802,
     "trades": 573,
     "win_rate": 0.39790575916230364,
-    "avg_r": -0.13340726544992498,
-    "profit_factor": 0.6733669005685523,
+    "avg_r": -0.13320257709235941,
+    "profit_factor": 0.6737888899696709,
     "worst_month": -0.07037824418987881,
     "worst_month_label": "2025-02",
     "longest_losing_streak": 15,
-    "exposure": 1.7365725157324747
+    "exposure": 1.736356986100951
    },
    "regimes": {
     "bear": {
-     "avg_month": -0.025194201179745867,
+     "avg_month": -0.025140972968417774,
      "months": 12
     },
     "chop": {
@@ -656,7 +656,7 @@
    "metrics": {
     "return": 0.3855240603474601,
     "max_dd": -0.16607163099099997,
-    "sharpe": 0.6939113901761351,
+    "sharpe": 0.6936065747451065,
     "calmar": 2.321432372566709,
     "trades": 320,
     "win_rate": 0.31875,
@@ -665,7 +665,7 @@
     "worst_month": -0.06844008105298327,
     "worst_month_label": "2024-12",
     "longest_losing_streak": 19,
-    "exposure": 0.9310698082833309
+    "exposure": 0.9307973664959766
    },
    "regimes": {
     "bear": {
@@ -682,14 +682,14 @@
     }
    },
    "score": {
-    "wf_profit": 2,
+    "wf_profit": 3,
     "max_dd": 2,
     "trades": 5,
     "losing_streak": 1,
     "bear_chop": 2,
-    "total": 2.4
+    "total": 2.6
    },
-   "beats_buy_hold": false,
+   "beats_buy_hold": true,
    "chosen": [
     {
      "test_start": "2023-11-01",
@@ -741,7 +741,7 @@
    "metrics": {
     "return": 0.20870029307941396,
     "max_dd": -0.16766951679657516,
-    "sharpe": 0.5070578571290064,
+    "sharpe": 0.5068352580217726,
     "calmar": 1.2447121997293005,
     "trades": 244,
     "win_rate": 0.29098360655737704,
@@ -750,7 +750,7 @@
     "worst_month": -0.04881502819091155,
     "worst_month_label": "2024-01",
     "longest_losing_streak": 14,
-    "exposure": 0.574271915703205
+    "exposure": 0.5741038771031456
    },
    "regimes": {
     "bear": {
@@ -826,7 +826,7 @@
    "metrics": {
     "return": 0.015315943196536841,
     "max_dd": -0.09636339616077105,
-    "sharpe": 0.11666078181402162,
+    "sharpe": 0.1166096017473364,
     "calmar": 0.1589394293553538,
     "trades": 112,
     "win_rate": 0.4107142857142857,
@@ -835,7 +835,7 @@
     "worst_month": -0.026079390591194795,
     "worst_month_label": "2024-04",
     "longest_losing_streak": 12,
-    "exposure": 0.13771403483096736
+    "exposure": 0.13767373811265546
    },
    "regimes": {
     "bear": {
@@ -911,7 +911,7 @@
    "metrics": {
     "return": 0.0036891366215217047,
     "max_dd": -0.08687692159914695,
-    "sharpe": 0.048502007077136006,
+    "sharpe": 0.048480729495444734,
     "calmar": 0.04246394270901432,
     "trades": 130,
     "win_rate": 0.3923076923076923,
@@ -920,7 +920,7 @@
     "worst_month": -0.026111329814939688,
     "worst_month_label": "2024-01",
     "longest_losing_streak": 10,
-    "exposure": 0.20020488804331918
+    "exposure": 0.20014630577907827
    },
    "regimes": {
     "bear": {
@@ -996,7 +996,7 @@
    "metrics": {
     "return": 0.07405003678946276,
     "max_dd": -0.16660827496845065,
-    "sharpe": 0.3168154297815782,
+    "sharpe": 0.31667640711289546,
     "calmar": 0.44445593595807326,
     "trades": 234,
     "win_rate": 0.37606837606837606,
@@ -1005,7 +1005,7 @@
     "worst_month": -0.04157282505905324,
     "worst_month_label": "2025-01",
     "longest_losing_streak": 15,
-    "exposure": 1.0916142250841505
+    "exposure": 1.0912948061448426
    },
    "regimes": {
     "bear": {
@@ -1081,7 +1081,7 @@
    "metrics": {
     "return": 0.18731963600900636,
     "max_dd": -0.2679274441192735,
-    "sharpe": 0.4428015524718687,
+    "sharpe": 0.4426071944904444,
     "calmar": 0.6991431453569837,
     "trades": 979,
     "win_rate": 0.2686414708886619,
@@ -1090,7 +1090,7 @@
     "worst_month": -0.0643817496047302,
     "worst_month_label": "2025-10",
     "longest_losing_streak": 31,
-    "exposure": 1.8697497438899457
+    "exposure": 1.8692026335040235
    },
    "regimes": {
     "bear": {
@@ -1164,22 +1164,22 @@
    "reason": "baseline: \u0e01\u0e25\u0e22\u0e38\u0e17\u0e18\u0e4c\u0e17\u0e35\u0e48\u0e1a\u0e2d\u0e17\u0e15\u0e31\u0e27\u0e41\u0e23\u0e01\u0e43\u0e0a\u0e49\u0e2d\u0e22\u0e39\u0e48 (EMA9/21 + RSI<70) \u2014 \u0e15\u0e49\u0e2d\u0e07\u0e1e\u0e34\u0e2a\u0e39\u0e08\u0e19\u0e4c\u0e27\u0e48\u0e32\u0e21\u0e35 edge \u0e08\u0e23\u0e34\u0e07\u0e2b\u0e23\u0e37\u0e2d\u0e44\u0e21\u0e48",
    "kills": "\u0e15\u0e25\u0e32\u0e14 sideways",
    "metrics": {
-    "return": -0.42302837961858997,
+    "return": -0.4216926470237511,
     "max_dd": -0.46713230786394166,
-    "sharpe": -0.8748840331113028,
-    "calmar": -0.90558578907328,
+    "sharpe": -0.8704678616771466,
+    "calmar": -0.9027263580890545,
     "trades": 1154,
-    "win_rate": 0.28162911611785096,
-    "avg_r": -0.07832331995392805,
-    "profit_factor": 0.8493207124485195,
+    "win_rate": 0.2824956672443674,
+    "avg_r": -0.0778964978134199,
+    "profit_factor": 0.8497634843396125,
     "worst_month": -0.11594894951640267,
     "worst_month_label": "2026-10",
     "longest_losing_streak": 27,
-    "exposure": 2.1721059563881164
+    "exposure": 2.1729334308705193
    },
    "regimes": {
     "bear": {
-     "avg_month": -0.043068504083580005,
+     "avg_month": -0.04287801953298382,
      "months": 12
     },
     "chop": {
@@ -1251,7 +1251,7 @@
    "metrics": {
     "return": 0.342915971791359,
     "max_dd": -0.14026456260466968,
-    "sharpe": 0.806405505004981,
+    "sharpe": 0.8060511103652857,
     "calmar": 2.444779817678216,
     "trades": 267,
     "win_rate": 0.30711610486891383,
@@ -1260,7 +1260,7 @@
     "worst_month": -0.06196944470225041,
     "worst_month_label": "2024-04",
     "longest_losing_streak": 20,
-    "exposure": 2.1298112103029414
+    "exposure": 2.1291880029261154
    },
    "regimes": {
     "bear": {
@@ -1336,7 +1336,7 @@
    "metrics": {
     "return": -0.18196756654269008,
     "max_dd": -0.3860846262983214,
-    "sharpe": -0.258447042281817,
+    "sharpe": -0.25833364285063704,
     "calmar": -0.4713152354377526,
     "trades": 973,
     "win_rate": 0.33504624871531347,
@@ -1345,7 +1345,7 @@
     "worst_month": -0.09239939122707852,
     "worst_month_label": "2024-04",
     "longest_losing_streak": 26,
-    "exposure": 1.6170057075954924
+    "exposure": 1.616532553035845
    },
    "regimes": {
     "bear": {
@@ -1421,7 +1421,7 @@
    "metrics": {
     "return": 0.38495409790654,
     "max_dd": -0.15483946837767049,
-    "sharpe": 0.8384561077660636,
+    "sharpe": 0.8380875745193578,
     "calmar": 2.486149700330891,
     "trades": 589,
     "win_rate": 0.3463497453310696,
@@ -1430,7 +1430,7 @@
     "worst_month": -0.0610915091075912,
     "worst_month_label": "2026-04",
     "longest_losing_streak": 20,
-    "exposure": 1.3695302209863895
+    "exposure": 1.3691294806144843
    },
    "regimes": {
     "bear": {
@@ -1447,14 +1447,14 @@
     }
    },
    "score": {
-    "wf_profit": 2,
+    "wf_profit": 4,
     "max_dd": 2,
     "trades": 5,
     "losing_streak": 1,
     "bear_chop": 2,
-    "total": 2.4
+    "total": 2.8
    },
-   "beats_buy_hold": false,
+   "beats_buy_hold": true,
    "chosen": [
     {
      "test_start": "2023-11-01",
@@ -1506,7 +1506,7 @@
    "metrics": {
     "return": 0.3589202122165056,
     "max_dd": -0.16962505261050465,
-    "sharpe": 0.8007631054402781,
+    "sharpe": 0.8004111992284093,
     "calmar": 2.1159622749869564,
     "trades": 621,
     "win_rate": 0.3446054750402576,
@@ -1515,7 +1515,7 @@
     "worst_month": -0.06118667176695991,
     "worst_month_label": "2026-04",
     "longest_losing_streak": 18,
-    "exposure": 1.3780184399238988
+    "exposure": 1.3776152158010242
    },
    "regimes": {
     "bear": {
@@ -1597,7 +1597,7 @@
    "metrics": {
     "return": 0.1568656618532429,
     "max_dd": -0.1745950763593912,
-    "sharpe": 0.37466922135902664,
+    "sharpe": 0.3745047936709354,
     "calmar": 0.8984540980430995,
     "trades": 403,
     "win_rate": 0.315136476426799,
@@ -1606,7 +1606,7 @@
     "worst_month": -0.04585410761108233,
     "worst_month_label": "2026-10",
     "longest_losing_streak": 20,
-    "exposure": 1.2006439338504318
+    "exposure": 1.2002926115581565
    },
    "regimes": {
     "bear": {
@@ -1682,7 +1682,7 @@
    "metrics": {
     "return": -0.0005990034676360834,
     "max_dd": -0.07708718391981384,
-    "sharpe": -0.01477519931114767,
+    "sharpe": -0.014768717544946366,
     "calmar": -0.0077704676338827905,
     "trades": 60,
     "win_rate": 0.3333333333333333,
@@ -1691,7 +1691,7 @@
     "worst_month": -0.02628701738347272,
     "worst_month_label": "2024-04",
     "longest_losing_streak": 10,
-    "exposure": 0.2849407288160398
+    "exposure": 0.2848573518653987
    },
    "regimes": {
     "bear": {
@@ -1767,7 +1767,7 @@
    "metrics": {
     "return": -0.015318845303691875,
     "max_dd": -0.020711011876467622,
-    "sharpe": -0.5957405170142901,
+    "sharpe": -0.5954789159926236,
     "calmar": -0.7396473622371651,
     "trades": 10,
     "win_rate": 0.3,
@@ -1776,7 +1776,7 @@
     "worst_month": -0.006070783563026705,
     "worst_month_label": "2026-03",
     "longest_losing_streak": 5,
-    "exposure": 0.00775647592565491
+    "exposure": 0.007754206291148501
    },
    "regimes": {
     "bear": {
@@ -1852,7 +1852,7 @@
    "metrics": {
     "return": 0.15455406149388007,
     "max_dd": -0.1642066834641156,
-    "sharpe": 0.37172174625822246,
+    "sharpe": 0.3715586130857991,
     "calmar": 0.9412166315852488,
     "trades": 330,
     "win_rate": 0.31212121212121213,
@@ -1861,7 +1861,7 @@
     "worst_month": -0.07103989998867999,
     "worst_month_label": "2024-12",
     "longest_losing_streak": 14,
-    "exposure": 1.0074637787209133
+    "exposure": 1.0071689831748354
    },
    "regimes": {
     "bear": {
@@ -1937,7 +1937,7 @@
    "metrics": {
     "return": 0.3656809084819317,
     "max_dd": -0.19085638882434508,
-    "sharpe": 0.6220291055624749,
+    "sharpe": 0.6217559367602389,
     "calmar": 1.9160003536401737,
     "trades": 717,
     "win_rate": 0.298465829846583,
@@ -1946,7 +1946,7 @@
     "worst_month": -0.06177263714314318,
     "worst_month_label": "2026-07",
     "longest_losing_streak": 33,
-    "exposure": 1.7841358115030002
+    "exposure": 1.7836137527432334
    },
    "regimes": {
     "bear": {
@@ -2016,7 +2016,7 @@
    "metrics": {
     "return": -0.5778554126144655,
     "max_dd": -0.604840583404715,
-    "sharpe": -1.6327258678205203,
+    "sharpe": -1.63200436698191,
     "calmar": -0.9553846558404745,
     "trades": 614,
     "win_rate": 0.2996742671009772,
@@ -2025,7 +2025,7 @@
     "worst_month": -0.10944937186465864,
     "worst_month_label": "2026-06",
     "longest_losing_streak": 36,
-    "exposure": 1.6325186594468022
+    "exposure": 1.6320409656181418
    },
    "regimes": {
     "bear": {
@@ -2101,7 +2101,7 @@
    "metrics": {
     "return": 0.043127345765103575,
     "max_dd": -0.13961457557942236,
-    "sharpe": 0.23021262628179343,
+    "sharpe": 0.23011161915504216,
     "calmar": 0.30890288915837283,
     "trades": 151,
     "win_rate": 0.2980132450331126,
@@ -2110,7 +2110,7 @@
     "worst_month": -0.038551570562622595,
     "worst_month_label": "2024-04",
     "longest_losing_streak": 14,
-    "exposure": 2.6091028830674667
+    "exposure": 2.6083394294074616
    },
    "regimes": {
     "bear": {
@@ -2184,22 +2184,22 @@
    "reason": "\u0e01\u0e0e\u0e04\u0e25\u0e32\u0e2a\u0e2a\u0e34\u0e01: RSI14 \u0e25\u0e07\u0e15\u0e48\u0e33\u0e01\u0e27\u0e48\u0e32 30 = \u0e02\u0e32\u0e22\u0e21\u0e32\u0e01\u0e40\u0e01\u0e34\u0e19\u0e44\u0e1b \u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27\u0e02\u0e32\u0e22\u0e40\u0e21\u0e37\u0e48\u0e2d RSI \u0e40\u0e01\u0e34\u0e19 70 (\u0e15\u0e31\u0e27\u0e17\u0e35\u0e48\u0e14\u0e35\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14\u0e43\u0e19\u0e44\u0e25\u0e1a\u0e23\u0e32\u0e23\u0e35\u0e2b\u0e38\u0e49\u0e19 +133%)",
    "kills": "\u0e40\u0e17\u0e23\u0e19\u0e14\u0e4c\u0e02\u0e32\u0e25\u0e07\u0e17\u0e35\u0e48 RSI \u0e15\u0e48\u0e33\u0e04\u0e49\u0e32\u0e07\u0e19\u0e32\u0e19",
    "metrics": {
-    "return": -0.15033049711918423,
+    "return": -0.15098954392197228,
     "max_dd": -0.20165785863807162,
-    "sharpe": -0.6650771888520598,
-    "calmar": -0.7454730409936172,
+    "sharpe": -0.6681618834332731,
+    "calmar": -0.7487411844086025,
     "trades": 320,
-    "win_rate": 0.475,
-    "avg_r": -0.09530693576757071,
-    "profit_factor": 0.766466534432644,
+    "win_rate": 0.471875,
+    "avg_r": -0.09578229094669517,
+    "profit_factor": 0.7656395159950498,
     "worst_month": -0.04633367431976365,
     "worst_month_label": "2024-04",
     "longest_losing_streak": 12,
-    "exposure": 3.5584662666471534
+    "exposure": 3.5585954645208484
    },
    "regimes": {
     "bear": {
-     "avg_month": -0.020271122587414897,
+     "avg_month": -0.020334878520855793,
      "months": 12
     },
     "chop": {
@@ -2271,7 +2271,7 @@
    "metrics": {
     "return": 0.0076047517637019,
     "max_dd": -0.03306167658242909,
-    "sharpe": 0.14559534836898536,
+    "sharpe": 0.14553147313513137,
     "calmar": 0.23001712404819513,
     "trades": 99,
     "win_rate": 0.6161616161616161,
@@ -2280,7 +2280,7 @@
     "worst_month": -0.020269935892112456,
     "worst_month_label": "2024-08",
     "longest_losing_streak": 5,
-    "exposure": 0.30396604712424996
+    "exposure": 0.30387710314557426
    },
    "regimes": {
     "bear": {
@@ -2350,7 +2350,7 @@
    "metrics": {
     "return": 0.020533701033188967,
     "max_dd": -0.18059292614588762,
-    "sharpe": 0.10333426960386206,
+    "sharpe": 0.1032889363547439,
     "calmar": 0.11370157996444065,
     "trades": 449,
     "win_rate": 0.18485523385300667,
@@ -2359,7 +2359,7 @@
     "worst_month": -0.08188038085314875,
     "worst_month_label": "2024-01",
     "longest_losing_streak": 30,
-    "exposure": 2.9900482950387826
+    "exposure": 2.989173372348208
    },
    "regimes": {
     "bear": {
@@ -2427,22 +2427,22 @@
    "reason": "\u0e01\u0e0e\u0e04\u0e25\u0e32\u0e2a\u0e2a\u0e34\u0e01: \u0e1b\u0e34\u0e14\u0e40\u0e2b\u0e19\u0e37\u0e2d\u0e08\u0e38\u0e14\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 20 \u0e41\u0e17\u0e48\u0e07 = breakout \u0e02\u0e32\u0e22\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e2b\u0e25\u0e38\u0e14\u0e08\u0e38\u0e14\u0e15\u0e48\u0e33\u0e2a\u0e38\u0e14 20 \u0e41\u0e17\u0e48\u0e07 (Turtle \u0e41\u0e1a\u0e1a\u0e22\u0e48\u0e2d)",
    "kills": "\u0e15\u0e25\u0e32\u0e14 sideways \u0e17\u0e35\u0e48 breakout \u0e2b\u0e25\u0e2d\u0e01",
    "metrics": {
-    "return": -0.26508546276640854,
+    "return": -0.26518138224575294,
     "max_dd": -0.4325509136454848,
-    "sharpe": -0.6243689402799291,
-    "calmar": -0.6128422213521676,
+    "sharpe": -0.6243851798685232,
+    "calmar": -0.6130639743905233,
     "trades": 751,
     "win_rate": 0.28894806924101196,
-    "avg_r": -0.07010564023105309,
-    "profit_factor": 0.8412386616463116,
+    "avg_r": -0.07014016565874494,
+    "profit_factor": 0.8411586878992651,
     "worst_month": -0.07230588983457054,
     "worst_month_label": "2026-11",
     "longest_losing_streak": 29,
-    "exposure": 3.0686374945119272
+    "exposure": 3.06861741038771
    },
    "regimes": {
     "bear": {
-     "avg_month": -0.03153546278488096,
+     "avg_month": -0.03154591436619152,
      "months": 12
     },
     "chop": {
@@ -2508,7 +2508,7 @@
    "metrics": {
     "return": -0.3372265714380467,
     "max_dd": -0.5103379954543514,
-    "sharpe": -0.3319218907471217,
+    "sharpe": -0.33177623525594785,
     "calmar": -0.6607906415782652,
     "trades": 1012,
     "win_rate": 0.11363636363636363,
@@ -2517,7 +2517,7 @@
     "worst_month": -0.17757174971322798,
     "worst_month_label": "2024-04",
     "longest_losing_streak": 73,
-    "exposure": 3.019318015512952
+    "exposure": 3.0184345281638625
    },
    "regimes": {
     "bear": {
