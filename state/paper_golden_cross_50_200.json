@@ -1,24 +1,29 @@
 {
  "strategy": "golden_cross_50_200",
- "cash": 481.2791952487811,
- "positions": {
-  "PEPEUSDT": {
+ "cash": 498.7645571195338,
+ "positions": {},
+ "closed": [
+  {
    "entry": 3.64e-06,
    "qty": 5135375.165608435,
    "cost": 18.720804751218925,
    "stop": 3.153180650024855e-06,
    "target": null,
    "entry_time": "2026-12-12T04:07:10+00:00",
-   "checked_until": "2026-12-15T07:52:09+00:00",
-   "bars_held": 18,
+   "checked_until": "2026-12-15T08:07:09+00:00",
+   "bars_held": 19,
    "high_close": 3.67e-06,
-   "last_price": 3.48e-06,
+   "last_price": 3.41e-06,
    "signal_bar": "2026-12-12 00:00:00+00:00",
-   "risk_dist": 4.868193499751448e-07
+   "risk_dist": 4.868193499751448e-07,
+   "symbol": "PEPEUSDT",
+   "exit": 3.41e-06,
+   "exit_time": "2026-12-15T08:07:09+00:00",
+   "pnl": -1.2354428804662447,
+   "reason": "signal exit"
   }
- },
- "closed": [],
- "last_bar": "2026-12-15 00:00:00+00:00",
+ ],
+ "last_bar": "2026-12-15 04:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
@@ -47,5 +52,5 @@
  },
  "day": "2026-12-15",
  "day_start_equity": 499.2530083284106,
- "loss_streak": 0
+ "loss_streak": 1
 }
