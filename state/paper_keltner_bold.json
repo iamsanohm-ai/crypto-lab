@@ -1,7 +1,22 @@
 {
  "strategy": "keltner_bold",
- "cash": 498.5750214916209,
- "positions": {},
+ "cash": 467.85875917978393,
+ "positions": {
+  "LTCUSDT": {
+   "entry": 42.16,
+   "qty": 0.727472887249698,
+   "cost": 30.716262311836942,
+   "stop": 38.73323984006781,
+   "target": null,
+   "entry_time": "2026-12-16T08:07:08+00:00",
+   "checked_until": "2026-12-16T08:07:08+00:00",
+   "bars_held": 0,
+   "high_close": 42.16,
+   "last_price": 42.16,
+   "signal_bar": "2026-12-16 04:00:00+00:00",
+   "risk_dist": 3.4267601599321855
+  }
+ },
  "closed": [
   {
    "entry": 3.502,
@@ -23,7 +38,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-16 00:00:00+00:00",
+ "last_bar": "2026-12-16 04:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
