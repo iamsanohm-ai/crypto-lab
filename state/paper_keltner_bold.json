@@ -1,22 +1,7 @@
 {
  "strategy": "keltner_bold",
- "cash": 467.85875917978393,
- "positions": {
-  "LTCUSDT": {
-   "entry": 42.16,
-   "qty": 0.727472887249698,
-   "cost": 30.716262311836942,
-   "stop": 38.73323984006781,
-   "target": null,
-   "entry_time": "2026-12-16T08:07:08+00:00",
-   "checked_until": "2026-12-16T15:52:08+00:00",
-   "bars_held": 1,
-   "high_close": 42.16,
-   "last_price": 41.1,
-   "signal_bar": "2026-12-16 04:00:00+00:00",
-   "risk_dist": 3.4267601599321855
-  }
- },
+ "cash": 497.40796583752166,
+ "positions": {},
  "closed": [
   {
    "entry": 3.502,
@@ -36,9 +21,28 @@
    "exit_time": "2026-12-04T12:07:13+00:00",
    "pnl": -1.4249785083791693,
    "reason": "signal exit"
+  },
+  {
+   "entry": 42.16,
+   "qty": 0.727472887249698,
+   "cost": 30.716262311836942,
+   "stop": 38.73323984006781,
+   "target": null,
+   "entry_time": "2026-12-16T08:07:08+00:00",
+   "checked_until": "2026-12-16T16:07:09+00:00",
+   "bars_held": 2,
+   "high_close": 42.16,
+   "last_price": 40.39,
+   "signal_bar": "2026-12-16 04:00:00+00:00",
+   "risk_dist": 3.4267601599321855,
+   "symbol": "LTCUSDT",
+   "exit": 40.68,
+   "exit_time": "2026-12-16T16:07:09+00:00",
+   "pnl": -1.167055654099201,
+   "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-16 08:00:00+00:00",
+ "last_bar": "2026-12-16 12:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
@@ -67,5 +71,5 @@
  },
  "day": "2026-12-16",
  "day_start_equity": 498.5750214916209,
- "loss_streak": 1
+ "loss_streak": 2
 }
