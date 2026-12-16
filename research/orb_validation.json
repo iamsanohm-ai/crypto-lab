@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T07:39:33+00:00",
+ "generated_at": "2026-12-16T23:00:00+00:00",
  "period": [
   "2023-11-01",
   "2026-12-16"
  ],
  "universe": "Top 100 ตามสภาพคล่องรายเดือน (point-in-time รวมเหรียญที่ถูกถอด)",
- "samples": 16193,
- "weeks": 163,
+ "samples": 16293,
+ "weeks": 164,
  "cost_roundtrip": 0.003,
  "horizons": {
   "7d": {

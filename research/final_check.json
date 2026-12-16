@@ -128,6 +128,123 @@
   "robust_share_positive": 1.0,
   "robust_min_return": 0.35984371868571485
  },
+ "donchian_breakout": {
+  "most_chosen_params": {
+   "n": 30,
+   "stop": 3.0
+  },
+  "chosen_per_fold": [
+   {
+    "test_start": "2023-11-01",
+    "params": {
+     "n": 60,
+     "stop": 3.0
+    }
+   },
+   {
+    "test_start": "2024-05-01",
+    "params": {
+     "n": 120,
+     "stop": 2.0
+    }
+   },
+   {
+    "test_start": "2024-11-01",
+    "params": {
+     "n": 60,
+     "stop": 2.0
+    }
+   },
+   {
+    "test_start": "2025-05-01",
+    "params": {
+     "n": 30,
+     "stop": 2.0
+    }
+   },
+   {
+    "test_start": "2025-11-01",
+    "params": {
+     "n": 30,
+     "stop": 3.0
+    }
+   },
+   {
+    "test_start": "2026-05-01",
+    "params": {
+     "n": 30,
+     "stop": 3.0
+    }
+   }
+  ],
+  "base": {
+   "return": 0.17889368136162553,
+   "max_dd": -0.17089665320237524,
+   "sharpe": 0.3817978742841737,
+   "trades": 488
+  },
+  "fixed_params_full_oos": {
+   "return": 0.3151813730556672,
+   "max_dd": -0.12758553613607215,
+   "sharpe": 0.6218665654411538,
+   "trades": 506
+  },
+  "double_costs": {
+   "return": 0.022503785381185804,
+   "max_dd": -0.21194742238325215,
+   "sharpe": 0.10803723371373769,
+   "trades": 488
+  },
+  "fold_returns": {
+   "2023-11-01": 0.04798665453813222,
+   "2024-05-01": -0.050763510324347005,
+   "2024-11-01": 0.02607243207752119,
+   "2025-05-01": 0.0428830475734987,
+   "2025-11-01": -0.07182297783158009,
+   "2026-05-01": 0.1931636746044958
+  },
+  "positive_folds": 4,
+  "robustness": [
+   {
+    "change": "n\u00d70.8",
+    "return": 0.19473805887559603,
+    "sharpe": 0.41677130604003154,
+    "max_dd": -0.16883915108149905
+   },
+   {
+    "change": "n\u00d71.2",
+    "return": 0.23721786726681615,
+    "sharpe": 0.5209380264622259,
+    "max_dd": -0.1519667379919526
+   },
+   {
+    "change": "stop\u00d70.8",
+    "return": 0.2421210607801374,
+    "sharpe": 0.440425621768244,
+    "max_dd": -0.18312124049931944
+   },
+   {
+    "change": "stop\u00d71.2",
+    "return": 0.2736123509281949,
+    "sharpe": 0.6372294136587034,
+    "max_dd": -0.10838825347909053
+   },
+   {
+    "change": "trail\u00d70.8",
+    "return": 0.18448862258233567,
+    "sharpe": 0.43260552698694327,
+    "max_dd": -0.14970211802510014
+   },
+   {
+    "change": "trail\u00d71.2",
+    "return": 0.30891081303484413,
+    "sharpe": 0.5836936695889288,
+    "max_dd": -0.17466533513891913
+   }
+  ],
+  "robust_share_positive": 1.0,
+  "robust_min_return": 0.18448862258233567
+ },
  "golden_cross_50_200": {
   "most_chosen_params": {
    "fast": 30,
@@ -207,8 +324,8 @@
   "robustness": [
    {
     "change": "fast\u00d70.8",
-    "return": 0.10507467724811947,
-    "sharpe": 0.30134175046876543,
+    "return": 0.10343169765621996,
+    "sharpe": 0.29786266642623566,
     "max_dd": -0.18851455623583768
    },
    {
@@ -219,8 +336,8 @@
    },
    {
     "change": "slow\u00d70.8",
-    "return": 0.0787853154964826,
-    "sharpe": 0.24238642807646363,
+    "return": 0.07822843046924399,
+    "sharpe": 0.24121126610636096,
     "max_dd": -0.19224955466679972
    },
    {
@@ -231,7 +348,7 @@
    }
   ],
   "robust_share_positive": 1.0,
-  "robust_min_return": 0.0787853154964826
+  "robust_min_return": 0.07822843046924399
  },
  "keltner_bold": {
   "most_chosen_params": {
@@ -290,16 +407,16 @@
    }
   ],
   "base": {
-   "return": 0.3589202122165056,
+   "return": 0.3550062024803191,
    "max_dd": -0.16962505261050465,
-   "sharpe": 0.7997087764167536,
-   "trades": 621
+   "sharpe": 0.792757029643297,
+   "trades": 622
   },
   "fixed_params_full_oos": {
-   "return": 0.3589202122165056,
+   "return": 0.3550062024803191,
    "max_dd": -0.16962505261050465,
-   "sharpe": 0.7997087764167536,
-   "trades": 621
+   "sharpe": 0.792757029643297,
+   "trades": 622
   },
   "double_costs": {
    "return": 0.16255103037969998,
@@ -313,14 +430,14 @@
    "2024-11-01": 0.17998504703482388,
    "2025-05-01": 0.0746664534077166,
    "2025-11-01": -0.12686894492946366,
-   "2026-05-01": 0.14836904386925265
+   "2026-05-01": 0.145061471005127
   },
   "positive_folds": 5,
   "robustness": [
    {
     "change": "k\u00d70.8",
-    "return": 0.18359495525463965,
-    "sharpe": 0.4434116068605513,
+    "return": 0.18079910482296335,
+    "sharpe": 0.43801817549139505,
     "max_dd": -0.18189297124412562
    },
    {
@@ -331,31 +448,31 @@
    },
    {
     "change": "stop\u00d70.8",
-    "return": 0.5111988873528168,
-    "sharpe": 0.8731244322882016,
+    "return": 0.5057581271951939,
+    "sharpe": 0.8661580487819619,
     "max_dd": -0.18766916548432033
    },
    {
     "change": "stop\u00d71.2",
-    "return": 0.29929118875676664,
-    "sharpe": 0.7968435809804706,
+    "return": 0.2961726353168015,
+    "sharpe": 0.789991637683831,
     "max_dd": -0.1445739134649615
    },
    {
     "change": "rs\u00d70.8",
-    "return": 0.3568489363632743,
-    "sharpe": 0.7947622532004913,
+    "return": 0.3529408923885673,
+    "sharpe": 0.7878247980848104,
     "max_dd": -0.17461450994850392
    },
    {
     "change": "rs\u00d71.2",
-    "return": 0.352850663795756,
-    "sharpe": 0.788343589149175,
+    "return": 0.34895413578616363,
+    "sharpe": 0.7814001653561361,
     "max_dd": -0.16842968825085336
    }
   ],
   "robust_share_positive": 1.0,
-  "robust_min_return": 0.18359495525463965
+  "robust_min_return": 0.18079910482296335
  },
  "keltner_trend": {
   "most_chosen_params": {
@@ -761,6 +878,7 @@
  "_correlation": {
   "breakout_funding_filter": {
    "breakout_funding_filter": 1.0,
+   "donchian_breakout": 0.87,
    "golden_cross_50_200": 0.68,
    "keltner_bold": 0.73,
    "keltner_trend": 0.74,
@@ -768,8 +886,19 @@
    "volume_spike_momentum": 0.54,
    "weekly_open_trend": 0.7
   },
+  "donchian_breakout": {
+   "breakout_funding_filter": 0.87,
+   "donchian_breakout": 1.0,
+   "golden_cross_50_200": 0.71,
+   "keltner_bold": 0.83,
+   "keltner_trend": 0.84,
+   "ts_momentum": 0.65,
+   "volume_spike_momentum": 0.58,
+   "weekly_open_trend": 0.76
+  },
   "golden_cross_50_200": {
    "breakout_funding_filter": 0.68,
+   "donchian_breakout": 0.71,
    "golden_cross_50_200": 1.0,
    "keltner_bold": 0.66,
    "keltner_trend": 0.67,
@@ -779,6 +908,7 @@
   },
   "keltner_bold": {
    "breakout_funding_filter": 0.73,
+   "donchian_breakout": 0.83,
    "golden_cross_50_200": 0.66,
    "keltner_bold": 1.0,
    "keltner_trend": 0.98,
@@ -788,6 +918,7 @@
   },
   "keltner_trend": {
    "breakout_funding_filter": 0.74,
+   "donchian_breakout": 0.84,
    "golden_cross_50_200": 0.67,
    "keltner_bold": 0.98,
    "keltner_trend": 1.0,
@@ -797,6 +928,7 @@
   },
   "ts_momentum": {
    "breakout_funding_filter": 0.58,
+   "donchian_breakout": 0.65,
    "golden_cross_50_200": 0.73,
    "keltner_bold": 0.65,
    "keltner_trend": 0.66,
@@ -806,6 +938,7 @@
   },
   "volume_spike_momentum": {
    "breakout_funding_filter": 0.54,
+   "donchian_breakout": 0.58,
    "golden_cross_50_200": 0.48,
    "keltner_bold": 0.63,
    "keltner_trend": 0.63,
@@ -815,6 +948,7 @@
   },
   "weekly_open_trend": {
    "breakout_funding_filter": 0.7,
+   "donchian_breakout": 0.76,
    "golden_cross_50_200": 0.7,
    "keltner_bold": 0.77,
    "keltner_trend": 0.78,
