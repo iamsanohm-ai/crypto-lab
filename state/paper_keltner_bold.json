@@ -6,13 +6,13 @@
    "entry": 0.1133,
    "qty": 207.16011680121943,
    "cost": 23.50644809542853,
-   "stop": 0.10129460114432139,
+   "stop": 0.1050148710871053,
    "target": null,
    "entry_time": "2026-12-17T12:07:12+00:00",
-   "checked_until": "2026-12-17T15:52:11+00:00",
-   "bars_held": 0,
-   "high_close": 0.1133,
-   "last_price": 0.1127,
+   "checked_until": "2026-12-17T16:07:12+00:00",
+   "bars_held": 1,
+   "high_close": 0.1175,
+   "last_price": 0.1175,
    "signal_bar": "2026-12-17 08:00:00+00:00",
    "risk_dist": 0.012005398855678615
   },
@@ -23,10 +23,10 @@
    "stop": 3.562202223631593e-06,
    "target": null,
    "entry_time": "2026-12-17T12:07:13+00:00",
-   "checked_until": "2026-12-17T15:52:11+00:00",
-   "bars_held": 0,
+   "checked_until": "2026-12-17T16:07:12+00:00",
+   "bars_held": 1,
    "high_close": 3.92e-06,
-   "last_price": 3.9e-06,
+   "last_price": 3.79e-06,
    "signal_bar": "2026-12-17 08:00:00+00:00",
    "risk_dist": 3.5779777636840673e-07
   }
@@ -71,7 +71,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-17 08:00:00+00:00",
+ "last_bar": "2026-12-17 12:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",

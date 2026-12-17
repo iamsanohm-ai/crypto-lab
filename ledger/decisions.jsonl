@@ -9422,3 +9422,12 @@
 {"ts": "2026-12-17T15:52:10+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "TICK", "equity": 499.39, "cash": 456.03, "positions": ["LTCUSDT", "PEPEUSDT"], "new_bar": false}
 {"ts": "2026-12-17T15:52:10+00:00", "strategy": "breakout_funding_filter", "role": "challenger_2", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": false}
 {"ts": "2026-12-17T15:52:11+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "TICK", "equity": 497.07, "cash": 446.61, "positions": ["ENAUSDT", "PEPEUSDT"], "new_bar": false}
+{"ts": "2026-12-17T16:07:09+00:00", "strategy": "keltner_trend", "role": "champion", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-17 12:00:00+00:00", "candidates": []}
+{"ts": "2026-12-17T16:07:09+00:00", "strategy": "keltner_trend", "role": "champion", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": true}
+{"ts": "2026-12-17T16:07:10+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-17 12:00:00+00:00", "candidates": ["HYPEUSDT"]}
+{"ts": "2026-12-17T16:07:11+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "BUY", "symbol": "HYPEUSDT", "price": 65.98, "qty": 0.31274765497909923, "notional": 20.64, "stop": 58.0012271112478, "reason": "golden_cross_50_200 entry on bar 2026-12-17 12:00:00+00:00"}
+{"ts": "2026-12-17T16:07:11+00:00", "strategy": "golden_cross_50_200", "role": "challenger_1", "mode": "paper", "event": "TICK", "equity": 499.04, "cash": 435.37, "positions": ["LTCUSDT", "PEPEUSDT", "HYPEUSDT"], "new_bar": true}
+{"ts": "2026-12-17T16:07:11+00:00", "strategy": "breakout_funding_filter", "role": "challenger_2", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-17 12:00:00+00:00", "candidates": []}
+{"ts": "2026-12-17T16:07:11+00:00", "strategy": "breakout_funding_filter", "role": "challenger_2", "mode": "paper", "event": "TICK", "equity": 500, "cash": 500, "positions": [], "new_bar": true}
+{"ts": "2026-12-17T16:07:12+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "SIGNALS", "bar": "2026-12-17 12:00:00+00:00", "candidates": []}
+{"ts": "2026-12-17T16:07:12+00:00", "strategy": "keltner_bold", "role": "challenger_3", "mode": "paper", "event": "TICK", "equity": 497.3, "cash": 446.61, "positions": ["ENAUSDT", "PEPEUSDT"], "new_bar": true}
