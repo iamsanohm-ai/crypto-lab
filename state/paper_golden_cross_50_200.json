@@ -9,10 +9,10 @@
    "stop": 36.398261948972646,
    "target": null,
    "entry_time": "2026-12-16T20:07:09+00:00",
-   "checked_until": "2026-12-16T23:52:09+00:00",
-   "bars_held": 0,
+   "checked_until": "2026-12-17T00:07:11+00:00",
+   "bars_held": 1,
    "high_close": 41.11,
-   "last_price": 40.98,
+   "last_price": 40.3,
    "signal_bar": "2026-12-16 16:00:00+00:00",
    "risk_dist": 4.711738051027353
   }
@@ -38,7 +38,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-16 16:00:00+00:00",
+ "last_bar": "2026-12-16 20:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
@@ -65,7 +65,7 @@
    "TAOUSDT"
   ]
  },
- "day": "2026-12-16",
- "day_start_equity": 498.7645571195338,
+ "day": "2026-12-17",
+ "day_start_equity": 498.30320336538483,
  "loss_streak": 1
 }
