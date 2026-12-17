@@ -1,6 +1,6 @@
 {
  "strategy": "golden_cross_50_200",
- "cash": 476.97327008573814,
+ "cash": 456.03392400937986,
  "positions": {
   "LTCUSDT": {
    "entry": 41.11,
@@ -9,12 +9,26 @@
    "stop": 36.398261948972646,
    "target": null,
    "entry_time": "2026-12-16T20:07:09+00:00",
-   "checked_until": "2026-12-17T07:52:10+00:00",
-   "bars_held": 2,
+   "checked_until": "2026-12-17T08:07:11+00:00",
+   "bars_held": 3,
    "high_close": 41.11,
-   "last_price": 40.2,
+   "last_price": 40.24,
    "signal_bar": "2026-12-16 16:00:00+00:00",
    "risk_dist": 4.711738051027353
+  },
+  "PEPEUSDT": {
+   "entry": 3.76e-06,
+   "qty": 5560634.069204243,
+   "cost": 20.93934607635827,
+   "stop": 3.311965261119759e-06,
+   "target": null,
+   "entry_time": "2026-12-17T08:07:11+00:00",
+   "checked_until": "2026-12-17T08:07:11+00:00",
+   "bars_held": 0,
+   "high_close": 3.76e-06,
+   "last_price": 3.76e-06,
+   "signal_bar": "2026-12-17 04:00:00+00:00",
+   "risk_dist": 4.4803473888024104e-07
   }
  },
  "closed": [
@@ -38,7 +52,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-17 00:00:00+00:00",
+ "last_bar": "2026-12-17 04:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
