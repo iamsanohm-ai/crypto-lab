@@ -9,10 +9,10 @@
    "stop": 36.398261948972646,
    "target": null,
    "entry_time": "2026-12-16T20:07:09+00:00",
-   "checked_until": "2026-12-17T03:52:11+00:00",
-   "bars_held": 1,
+   "checked_until": "2026-12-17T04:07:10+00:00",
+   "bars_held": 2,
    "high_close": 41.11,
-   "last_price": 40.3,
+   "last_price": 40.2,
    "signal_bar": "2026-12-16 16:00:00+00:00",
    "risk_dist": 4.711738051027353
   }
@@ -38,7 +38,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-16 20:00:00+00:00",
+ "last_bar": "2026-12-17 00:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
