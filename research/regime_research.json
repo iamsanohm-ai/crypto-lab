@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T20:12:34+00:00",
+ "generated_at": "2026-12-18T20:16:44+00:00",
  "period": [
   "2023-11-01 00:00:00+00:00",
-  "2026-12-17 12:00:00+00:00"
+  "2026-12-18 16:00:00+00:00"
  ],
  "filters": [
   {
    "filter": "none",
    "label": "ไม่มีตัวกรอง (ซื้อทุกสัญญาณ)",
-   "return_pct": 23.43,
+   "return_pct": 23.5,
    "sharpe": 0.56,
    "max_dd_pct": -20.12,
    "trades": 687,
@@ -66,10 +66,10 @@
    "expectancy_r": 0.108
   }
  ],
- "btc_now": 45536,
- "ema200_now": 55005,
- "gap_pct": 20.8,
- "ema200_change_7d_pct": -7.73,
+ "btc_now": 45782,
+ "ema200_now": 54338,
+ "gap_pct": 18.7,
+ "ema200_change_7d_pct": -7.5,
  "crosses": [
   {
    "time": "2022-11-03 04:00:00+00:00",
@@ -1291,7 +1291,7 @@
    "price": 81776,
    "from_low_pct": 30.1,
    "next_30d_pct": -7.3,
-   "next_90d_pct": -44.3,
+   "next_90d_pct": -44.0,
    "stayed_above_days": 4.2,
    "complete": false
   },
@@ -1300,7 +1300,7 @@
    "price": 83331,
    "from_low_pct": 32.5,
    "next_30d_pct": -11.4,
-   "next_90d_pct": -45.4,
+   "next_90d_pct": -45.1,
    "stayed_above_days": 1.5,
    "complete": false
   },
@@ -1309,7 +1309,7 @@
    "price": 82418,
    "from_low_pct": 31.0,
    "next_30d_pct": -20.2,
-   "next_90d_pct": -44.7,
+   "next_90d_pct": -44.5,
    "stayed_above_days": 1.0,
    "complete": false
   },
@@ -1318,7 +1318,7 @@
    "price": 82070,
    "from_low_pct": 27.2,
    "next_30d_pct": -20.8,
-   "next_90d_pct": -44.5,
+   "next_90d_pct": -44.2,
    "stayed_above_days": 0.2,
    "complete": false
   },
@@ -1327,7 +1327,7 @@
    "price": 82116,
    "from_low_pct": 18.7,
    "next_30d_pct": -20.9,
-   "next_90d_pct": -44.5,
+   "next_90d_pct": -44.2,
    "stayed_above_days": 0.7,
    "complete": false
   },
@@ -1336,7 +1336,7 @@
    "price": 82138,
    "from_low_pct": 10.2,
    "next_30d_pct": -23.0,
-   "next_90d_pct": -44.6,
+   "next_90d_pct": -44.3,
    "stayed_above_days": 0.2,
    "complete": false
   },
@@ -1345,7 +1345,7 @@
    "price": 82618,
    "from_low_pct": 9.2,
    "next_30d_pct": -23.6,
-   "next_90d_pct": -44.9,
+   "next_90d_pct": -44.6,
    "stayed_above_days": 1.8,
    "complete": false
   },
@@ -1354,7 +1354,7 @@
    "price": 81778,
    "from_low_pct": 8.1,
    "next_30d_pct": -27.2,
-   "next_90d_pct": -44.3,
+   "next_90d_pct": -44.0,
    "stayed_above_days": 0.2,
    "complete": false
   },
@@ -1363,7 +1363,7 @@
    "price": 80504,
    "from_low_pct": 6.4,
    "next_30d_pct": -43.5,
-   "next_90d_pct": -43.4,
+   "next_90d_pct": -43.1,
    "stayed_above_days": 0.3,
    "complete": false
   }
