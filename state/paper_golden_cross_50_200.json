@@ -9,10 +9,10 @@
    "stop": 36.398261948972646,
    "target": null,
    "entry_time": "2026-12-16T20:07:09+00:00",
-   "checked_until": "2026-12-18T19:52:09+00:00",
-   "bars_held": 11,
+   "checked_until": "2026-12-18T20:22:10+00:00",
+   "bars_held": 12,
    "high_close": 41.75,
-   "last_price": 40.86,
+   "last_price": 41.69,
    "signal_bar": "2026-12-16 16:00:00+00:00",
    "risk_dist": 4.711738051027353
   },
@@ -23,8 +23,8 @@
    "stop": 3.311965261119759e-06,
    "target": null,
    "entry_time": "2026-12-17T08:07:11+00:00",
-   "checked_until": "2026-12-18T19:52:10+00:00",
-   "bars_held": 8,
+   "checked_until": "2026-12-18T20:22:10+00:00",
+   "bars_held": 9,
    "high_close": 3.91e-06,
    "last_price": 3.8e-06,
    "signal_bar": "2026-12-17 04:00:00+00:00",
@@ -37,10 +37,10 @@
    "stop": 58.0012271112478,
    "target": null,
    "entry_time": "2026-12-17T16:07:10+00:00",
-   "checked_until": "2026-12-18T19:52:10+00:00",
-   "bars_held": 6,
+   "checked_until": "2026-12-18T20:22:11+00:00",
+   "bars_held": 7,
    "high_close": 65.98,
-   "last_price": 65.15,
+   "last_price": 65.37,
    "signal_bar": "2026-12-17 12:00:00+00:00",
    "risk_dist": 7.978772888752201
   },
@@ -51,10 +51,10 @@
    "stop": 0.10110498994439382,
    "target": null,
    "entry_time": "2026-12-17T20:07:12+00:00",
-   "checked_until": "2026-12-18T19:52:11+00:00",
-   "bars_held": 5,
+   "checked_until": "2026-12-18T20:22:11+00:00",
+   "bars_held": 6,
    "high_close": 0.118,
-   "last_price": 0.1139,
+   "last_price": 0.1178,
    "signal_bar": "2026-12-17 16:00:00+00:00",
    "risk_dist": 0.016895010055606167
   }
@@ -80,7 +80,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-18 12:00:00+00:00",
+ "last_bar": "2026-12-18 16:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
