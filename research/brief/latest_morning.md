@@ -1,30 +1,26 @@
 ☀️ Crypto Lab — Morning brief
 
 ตลาด:
-BTC 44,618.70 (-0.95% 24h) · ETH 1,426.07 (+2.03% 24h) · SOL 55.49 (-0.11% 24h)  [Binance, 2026-12-18 04:54 UTC]
-Regime: ขาลง (BTC 44,621 < EMA200 54,630) → champion/challenger_2 จะไม่เปิดสถานะใหม่
+BTC 46,967.23 (+5.31% 24h) · ETH 1,557.46 (+9.25% 24h) · SOL 59.70 (+7.57% 24h)  [Binance, 2026-12-19 04:47 UTC]
+Regime: ขาลง (BTC 46,967 < EMA200 54,131) → champion/challenger_2 จะไม่เปิดสถานะใหม่
 
 วิเคราะห์ตลาด (ทั้งกระดาน):
-• ภาพรวม: ตลาดขาลง — BTC 44,743 อยู่ใต้ EMA200 (4h) -18.1%, 30 วัน -30.6%
-• ความกว้างตลาด: 11 จาก 65 เหรียญที่มีสภาพคล่อง (17%) อยู่เหนือ EMA200 — ส่วนใหญ่ยังอ่อนแอ
-• ความผันผวน BTC: 61% ต่อปี (ปกติ, เทียบค่าเฉลี่ย ~45 วัน 72%)
-• RSI BTC (4h): 45
-• แข็งสุด 30 วัน: INIT +131%, FRAX +70%, EDEN +39%, ALGO +28%, STRK +27%
-• อ่อนสุด 30 วัน: MOVR -77%, FF -55%, ZRO -52%, ZAMA -47%, XPL -46%
-• บอท: ถือเงินสด — กลยุทธ์หลัก (keltner_trend) รอให้ BTC กลับขึ้นเหนือ EMA200 (~54,639, ห่างอีก 9,896 หรือ 22.1%) ตามที่ backtest แสดงว่าการเข้าในตลาดขาลงขาดทุน
+• ภาพรวม: ตลาดขาลง — BTC 46,935 อยู่ใต้ EMA200 (4h) -13.0%, 30 วัน -25.7%
+• ความกว้างตลาด: 20 จาก 65 เหรียญที่มีสภาพคล่อง (31%) อยู่เหนือ EMA200 — ส่วนใหญ่ยังอ่อนแอ
+• ความผันผวน BTC: 64% ต่อปี (ปกติ, เทียบค่าเฉลี่ย ~45 วัน 72%)
+• RSI BTC (4h): 60
+• แข็งสุด 30 วัน: INIT +185%, EDEN +64%, FRAX +51%, STRK +40%, ALGO +37%
+• อ่อนสุด 30 วัน: FF -51%, ZRO -51%, XPL -45%, EIGEN -41%, RE -33%
+• บอท: มีสัญญาณซื้อ ALLO, PEPE, PUMP — บอทจะเข้าเฉพาะเหรียญใน Top 20 ที่ผ่าน Sentinel
 
 กลยุทธ์ (backtest OOS 3 ปี | paper ตั้งแต่เริ่ม):
 • champion: keltner_trend | BT +38.5%, DD -15.5%, Sharpe 0.84 | paper 500.00 USDT (+0.00), ถือ 0, ปิดแล้ว 0
-• challenger_1: golden_cross_50_200 | BT +34.3%, DD -14.0%, Sharpe 0.80 | paper 497.30 USDT (-2.70), ถือ 4, ปิดแล้ว 1
+• challenger_1: golden_cross_50_200 | BT +34.3%, DD -14.0%, Sharpe 0.80 | paper 502.59 USDT (+2.59), ถือ 4, ปิดแล้ว 1
 • challenger_2: breakout_funding_filter | BT +38.6%, DD -16.6%, Sharpe 0.69 | paper 500.00 USDT (+0.00), ถือ 0, ปิดแล้ว 0
-• challenger_3: keltner_bold | BT +35.5%, DD -17.0%, Sharpe 0.79 | paper 496.85 USDT (-3.15), ถือ 2, ปิดแล้ว 2
+• challenger_3: keltner_bold | BT +35.6%, DD -17.0%, Sharpe 0.79 | paper 500.91 USDT (+0.91), ถือ 2, ปิดแล้ว 2
 
-เทรด 24 ชม.ล่าสุด (5):
-  08:07 challenger_1 BUY PEPEUSDT @ 3.76e-06 — golden_cross_50_200 entry on bar 2026-12-17 04:00:00+00:00
-  12:07 challenger_3 BUY ENAUSDT @ 0.1133 — keltner_bold entry on bar 2026-12-17 08:00:00+00:00
-  12:07 challenger_3 BUY PEPEUSDT @ 3.92e-06 — keltner_bold entry on bar 2026-12-17 08:00:00+00:00
-  16:07 challenger_1 BUY HYPEUSDT @ 65.98 — golden_cross_50_200 entry on bar 2026-12-17 12:00:00+00:00
-  20:07 challenger_1 BUY ENAUSDT @ 0.118 — golden_cross_50_200 entry on bar 2026-12-17 16:00:00+00:00
+เทรด 24 ชม.ล่าสุด (0):
+  ไม่มี
 P&L ที่รับรู้ 24 ชม.: +0.00 USDT
 
 Sentinel:
