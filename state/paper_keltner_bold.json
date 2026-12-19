@@ -6,13 +6,13 @@
    "entry": 0.1133,
    "qty": 207.16011680121943,
    "cost": 23.50644809542853,
-   "stop": 0.106119341619972,
+   "stop": 0.1078611705214235,
    "target": null,
    "entry_time": "2026-12-17T12:07:12+00:00",
-   "checked_until": "2026-12-18T23:52:10+00:00",
-   "bars_held": 8,
-   "high_close": 0.1183,
-   "last_price": 0.1178,
+   "checked_until": "2026-12-19T00:07:09+00:00",
+   "bars_held": 9,
+   "high_close": 0.1205,
+   "last_price": 0.1205,
    "signal_bar": "2026-12-17 08:00:00+00:00",
    "risk_dist": 0.012005398855678615
   },
@@ -20,13 +20,13 @@
    "entry": 3.92e-06,
    "qty": 6950965.023960422,
    "cost": 27.28865456826574,
-   "stop": 3.562202223631593e-06,
+   "stop": 3.5837639616077215e-06,
    "target": null,
    "entry_time": "2026-12-17T12:07:13+00:00",
-   "checked_until": "2026-12-18T23:52:11+00:00",
-   "bars_held": 8,
-   "high_close": 3.92e-06,
-   "last_price": 3.8e-06,
+   "checked_until": "2026-12-19T00:07:10+00:00",
+   "bars_held": 9,
+   "high_close": 3.96e-06,
+   "last_price": 3.96e-06,
    "signal_bar": "2026-12-17 08:00:00+00:00",
    "risk_dist": 3.5779777636840673e-07
   }
@@ -71,7 +71,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-18 16:00:00+00:00",
+ "last_bar": "2026-12-18 20:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
@@ -98,7 +98,7 @@
    "TAOUSDT"
   ]
  },
- "day": "2026-12-18",
- "day_start_equity": 496.66812353926014,
+ "day": "2026-12-19",
+ "day_start_equity": 499.10147874325753,
  "loss_streak": 2
 }

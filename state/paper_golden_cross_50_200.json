@@ -9,10 +9,10 @@
    "stop": 36.398261948972646,
    "target": null,
    "entry_time": "2026-12-16T20:07:09+00:00",
-   "checked_until": "2026-12-18T23:52:08+00:00",
-   "bars_held": 12,
-   "high_close": 41.75,
-   "last_price": 41.69,
+   "checked_until": "2026-12-19T00:07:07+00:00",
+   "bars_held": 13,
+   "high_close": 41.82,
+   "last_price": 41.82,
    "signal_bar": "2026-12-16 16:00:00+00:00",
    "risk_dist": 4.711738051027353
   },
@@ -23,10 +23,10 @@
    "stop": 3.311965261119759e-06,
    "target": null,
    "entry_time": "2026-12-17T08:07:11+00:00",
-   "checked_until": "2026-12-18T23:52:09+00:00",
-   "bars_held": 9,
-   "high_close": 3.91e-06,
-   "last_price": 3.8e-06,
+   "checked_until": "2026-12-19T00:07:08+00:00",
+   "bars_held": 10,
+   "high_close": 3.96e-06,
+   "last_price": 3.96e-06,
    "signal_bar": "2026-12-17 04:00:00+00:00",
    "risk_dist": 4.4803473888024104e-07
   },
@@ -37,10 +37,10 @@
    "stop": 58.0012271112478,
    "target": null,
    "entry_time": "2026-12-17T16:07:10+00:00",
-   "checked_until": "2026-12-18T23:52:09+00:00",
-   "bars_held": 7,
-   "high_close": 65.98,
-   "last_price": 65.37,
+   "checked_until": "2026-12-19T00:07:08+00:00",
+   "bars_held": 8,
+   "high_close": 66.48,
+   "last_price": 66.48,
    "signal_bar": "2026-12-17 12:00:00+00:00",
    "risk_dist": 7.978772888752201
   },
@@ -51,10 +51,10 @@
    "stop": 0.10110498994439382,
    "target": null,
    "entry_time": "2026-12-17T20:07:12+00:00",
-   "checked_until": "2026-12-18T23:52:10+00:00",
-   "bars_held": 6,
-   "high_close": 0.118,
-   "last_price": 0.1178,
+   "checked_until": "2026-12-19T00:07:09+00:00",
+   "bars_held": 7,
+   "high_close": 0.1205,
+   "last_price": 0.1205,
    "signal_bar": "2026-12-17 16:00:00+00:00",
    "risk_dist": 0.016895010055606167
   }
@@ -80,7 +80,7 @@
    "reason": "signal exit"
   }
  ],
- "last_bar": "2026-12-18 16:00:00+00:00",
+ "last_bar": "2026-12-18 20:00:00+00:00",
  "halted": null,
  "universe": {
   "month": "2026-12",
@@ -107,7 +107,7 @@
    "TAOUSDT"
   ]
  },
- "day": "2026-12-18",
- "day_start_equity": 497.19370457227035,
+ "day": "2026-12-19",
+ "day_start_equity": 500.65732750091803,
  "loss_streak": 1
 }
